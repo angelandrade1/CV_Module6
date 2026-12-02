@@ -1,0 +1,52 @@
+{
+ "fx": 1567.141591868402,
+ "fy": 1566.2708802579261,
+ "cy": 536.4870397353804,
+ "Z_stated_m": 4.0,
+ "person_height_m": 1.7018,
+ "fps": 30.000300003000177,
+ "out": {
+  "t0": 0.8,
+  "t1": 8.0,
+  "n_frames": 199,
+  "direction": "left to right",
+  "px_per_frame_flow_median": 7.906864643096924,
+  "px_per_s_flow": 237.20831137602264,
+  "px_per_s_centroid": 254.4693344169645,
+  "flow_vs_centroid_pct": -6.783144649036011,
+  "limbs_px_per_frame_p90": 11.215740203857422,
+  "speed_flow": 0.6054547020048506,
+  "speed_centroid": 0.6495120434231526,
+  "head_y_median": 442.76653370200137,
+  "head_above_camera_m": 0.2393468644911425,
+  "sole_y_predicted": 1109.136479707736,
+  "feet_cut_share": 1.0,
+  "visible_h_px_median": 638.0,
+  "distance_upper_bound_m": 4.177868000035954
+ },
+ "back": {
+  "t0": 10.4,
+  "t1": 12.8,
+  "n_frames": 68,
+  "direction": "right to left",
+  "px_per_frame_flow_median": -8.544926643371582,
+  "px_per_s_flow": -256.35036280477675,
+  "px_per_s_centroid": -279.2329792212955,
+  "flow_vs_centroid_pct": -8.194811544228099,
+  "limbs_px_per_frame_p90": 12.261434078216553,
+  "speed_flow": 0.6543132136494361,
+  "speed_centroid": 0.712719209725993,
+  "head_y_median": 440.660567221159,
+  "head_above_camera_m": 0.24472515890339785,
+  "sole_y_predicted": 1107.0305132268936,
+  "feet_cut_share": 1.0,
+  "visible_h_px_median": 640.0,
+  "distance_upper_bound_m": 4.164812162535841
+ },
+ "head_above_camera_m": 0.24203601169727018,
+ "camera_height_m": 1.4597639883027298,
+ "background_frames": [
+  252,
+  291
+ ]
+}

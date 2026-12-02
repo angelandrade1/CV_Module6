@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# the original recordings (IMG_0468.mov is over GitHub's 100 MiB file limit); see data/README.md
+data/videos/
+
+# frame timestamps from ffprobe, written by m6_common.py on first use of each video
+output/cache/
+
+# short test clips from flow_video.py --start/--stop (e.g. v1_dense_0_300.mp4, v1_flow_stats_0_300.csv)
+output/flow/*_[0-9]*_[0-9]*

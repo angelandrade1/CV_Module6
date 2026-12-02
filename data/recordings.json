@@ -1,0 +1,56 @@
+{
+ "_about": "Everything measured or noted while recording, as given by the student. Scripts read this file; nothing here is computed. Times are seconds from the start of each video (QuickTime player time). Lengths in meters unless the key says otherwise.",
+ "camera": {
+  "phone": "iPhone 17 Pro, main (1x) camera",
+  "mode": "Video, 1080p HD at 30 fps, SDR (BT.709); exposure and focus automatic",
+  "stabilisation": "unknown (left at the phone's default)"
+ },
+ "person": {
+  "height_barefoot_in": 66.0,
+  "sole_thickness_in": 1.0,
+  "_sole_note": "Assumed typical sneaker sole under the heel; the 5.75 in shoe height (sole to ankle collar) does not add to standing height. Change this value if measured."
+ },
+ "videos": {
+  "v1": {
+   "file": "videos/IMG_0468.mov",
+   "title": "Video 1: stationary camera",
+   "setup": "Phone on a gimbal at chest height, level, landscape; camera does not move.",
+   "segments": [
+    {"id": "walk_across", "start": 0.0, "end": 13.41, "label": "Walk across the frame, parallel to the image plane",
+     "note": "Starts at the left edge already walking; off-screen on the right at 8.25 s; walks back toward the middle by 13.41 s."},
+    {"id": "approach_retreat", "start": 13.41, "end": 29.5, "label": "Walk toward the camera and back away",
+     "note": "Chest at the camera at 20 s; back away by 28.51 s; stands about 1.5 m away from 29.5 s."},
+    {"id": "board_flat", "start": 30.96, "end": 53.11, "label": "Checkerboard held flat-on, moved side to side and up and down",
+     "note": "About 1.5 m from the camera."},
+    {"id": "board_tilt", "start": 53.11, "end": 69.6, "label": "Checkerboard tilted to several angles (video-mode calibration)"}
+   ],
+   "measurements": {
+    "walk_path_perpendicular_distance_m": 4.0,
+    "walk_path_length_between_tape_m": 5.84,
+    "_tape_note": "Tape marks are outside the frame and the recording starts mid-walk, so the time between the marks cannot be counted from frames. The walking speed is checked with the person's height as a ruler instead.",
+    "board_distance_m_approx": 1.5
+   },
+   "checkerboard": {"inner_cols": 9, "inner_rows": 6, "square_mm": 25.0, "source": "Module 2 printed board"}
+  },
+  "v2": {
+   "file": "videos/IMG_0470.mov",
+   "title": "Video 2: moving camera",
+   "setup": "Hand-held while walking in the yard, with short still pauses between segments.",
+   "segments": [
+    {"id": "forward", "start": 0.0, "end": 15.0, "label": "Walk slowly toward the shed, camera facing forward",
+     "note": "Expected: focus of expansion; near things move faster."},
+    {"id": "turn", "start": 15.0, "end": 20.0, "label": "Turn the camera 90 degrees to the side"},
+    {"id": "sideways", "start": 20.0, "end": 38.5, "label": "Walk back to the start with the camera facing sideways",
+     "note": "Expected: motion parallax; nearer things move faster across the image."},
+    {"id": "pan", "start": 38.5, "end": 52.8, "label": "Stand still and pan 90 degrees back toward the shed",
+     "note": "Expected: near-uniform flow, independent of depth."}
+   ],
+   "measurements": {
+    "sideways_depths_m": {"fence_top": 1.83, "small_bare_tree": 3.81, "other_bare_trees": 6.6},
+    "turn_angle_deg": 90.0,
+    "pan_angle_deg": 90.0,
+    "_unexplained_note": "Also noted for the forward walk: '153, 110, 6 ft' (meaning not stated; not used)."
+   }
+  }
+ }
+}

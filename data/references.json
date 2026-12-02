@@ -1,0 +1,194 @@
+{
+ "_about": "Every source used in Module 6. 'url' opens the work (an open copy or the publisher's page); 'doi' is the permanent identifier where one exists. Each link was looked up on 1 December 2026. 'used_for' says where it is used. validate.py copies this file into output/validation/summary.json.",
+ "refs": [
+  {
+   "key": "lucas1981",
+   "cite": "B. D. Lucas and T. Kanade, \"An iterative image registration technique with an application to stereo vision,\" Proc. 7th Int. Joint Conf. on Artificial Intelligence (IJCAI '81), vol. 2, pp. 674-679, 1981.",
+   "url": "https://ijcai.org/proceedings/1981/127",
+   "doi": null,
+   "used_for": "The Lucas-Kanade method: least squares over a window, Newton-Raphson iteration (lk_track.py)."
+  },
+  {
+   "key": "horn1981",
+   "cite": "B. K. P. Horn and B. G. Schunck, \"Determining optical flow,\" Artificial Intelligence, vol. 17, pp. 185-203, 1981. Open copy: MIT AI Memo 572.",
+   "url": "https://dspace.mit.edu/handle/1721.1/6337",
+   "doi": "10.1016/0004-3702(81)90024-2",
+   "used_for": "Brightness constancy and the optical flow constraint equation (lk_track.py); the aperture problem (analyze_flow.py, the gray dots in flow_video.py)."
+  },
+  {
+   "key": "bouguet2000",
+   "cite": "J.-Y. Bouguet, \"Pyramidal implementation of the Lucas Kanade feature tracker: description of the algorithm,\" Intel Corporation, Microprocessor Research Labs, 2000 (distributed with OpenCV).",
+   "url": "https://robots.stanford.edu/cs223b04/algo_tracking.pdf",
+   "doi": null,
+   "used_for": "Pyramidal iterative tracking, the [1 4 6 4 1]/16 pyramid, the gradient of frame t held fixed (lk_track.py)."
+  },
+  {
+   "key": "shi1994",
+   "cite": "J. Shi and C. Tomasi, \"Good features to track,\" Proc. IEEE Conf. Computer Vision and Pattern Recognition (CVPR), pp. 593-600, 1994.",
+   "url": "https://users.cs.duke.edu/~tomasi/papers/shi/shiCvpr94.pdf",
+   "doi": "10.1109/CVPR.1994.323794",
+   "used_for": "The minimum eigenvalue of the structure tensor as the trackability test; goodFeaturesToTrack."
+  },
+  {
+   "key": "baker2004",
+   "cite": "S. Baker and I. Matthews, \"Lucas-Kanade 20 years on: a unifying framework,\" Int. J. Computer Vision, vol. 56, no. 3, pp. 221-255, 2004.",
+   "url": "https://ri.cmu.edu/publications/lucas-kanade-20-years-on-a-unifying-framework",
+   "doi": "10.1023/B:VISI.0000011205.11775.fd",
+   "used_for": "Lucas-Kanade as Gauss-Newton minimization of the sum of squared differences (lk_track.py)."
+  },
+  {
+   "key": "farneback2003",
+   "cite": "G. Farnebäck, \"Two-frame motion estimation based on polynomial expansion,\" Proc. 13th Scandinavian Conf. on Image Analysis (SCIA), LNCS 2749, pp. 363-370, 2003.",
+   "url": "https://www.ida.liu.se/ext/WITAS-ev/Computer_Vision_Technologies/PaperInfo/farneback03.html",
+   "doi": "10.1007/3-540-45103-X_50",
+   "used_for": "The dense optical flow in the flow videos and the flow statistics (cv2.calcOpticalFlowFarneback)."
+  },
+  {
+   "key": "baker2011",
+   "cite": "S. Baker, D. Scharstein, J. P. Lewis, S. Roth, M. J. Black and R. Szeliski, \"A database and evaluation methodology for optical flow,\" Int. J. Computer Vision, vol. 92, pp. 1-31, 2011 (open access).",
+   "url": "https://link.springer.com/article/10.1007/s11263-010-0390-2",
+   "doi": "10.1007/s11263-010-0390-2",
+   "used_for": "The color wheel used to draw flow (hue = direction, saturation = speed; m6_common.py)."
+  },
+  {
+   "key": "zhang2000",
+   "cite": "Z. Zhang, \"A flexible new technique for camera calibration,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 22, no. 11, pp. 1330-1334, 2000. Open copy: Microsoft Research MSR-TR-98-71.",
+   "url": "https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/",
+   "doi": "10.1109/34.888718",
+   "used_for": "Calibrating video mode from the tilted checkerboard (calibrate_video.py); Part B: the photo-mode intrinsics in data/partB/photo_calibration.json were made with this method."
+  },
+  {
+   "key": "lh1980",
+   "cite": "H. C. Longuet-Higgins and K. Prazdny, \"The interpretation of a moving retinal image,\" Proc. Royal Society of London B, vol. 208, pp. 385-397, 1980.",
+   "url": "https://royalsocietypublishing.org/doi/10.1098/rspb.1980.0057",
+   "doi": "10.1098/rspb.1980.0057",
+   "used_for": "The motion field of a rigid scene: translation depends on depth, rotation does not (analyze_flow.py: focus of expansion, parallax)."
+  },
+  {
+   "key": "lee1976",
+   "cite": "D. N. Lee, \"A theory of visual control of braking based on information about time-to-collision,\" Perception, vol. 5, no. 4, pp. 437-459, 1976.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1005020/",
+   "doi": "10.1068/p050437",
+   "used_for": "Time to contact from the rate of expansion, tau (analyze_flow.py)."
+  },
+  {
+   "key": "lh1981",
+   "cite": "H. C. Longuet-Higgins, \"A computer algorithm for reconstructing a scene from two projections,\" Nature, vol. 293, pp. 133-135, 1981.",
+   "url": "https://www.nature.com/articles/293133a0",
+   "doi": "10.1038/293133a0",
+   "used_for": "The essential matrix: camera rotation and translation direction from point pairs (analyze_flow.py)."
+  },
+  {
+   "key": "nister2004",
+   "cite": "D. Nistér, \"An efficient solution to the five-point relative pose problem,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 26, no. 6, pp. 756-770, 2004.",
+   "url": "https://ieeexplore.ieee.org/document/1288525",
+   "doi": "10.1109/TPAMI.2004.17",
+   "used_for": "The five-point algorithm inside cv2.findEssentialMat (focus of expansion, parallax); Part B: the essential-matrix comparison on the planar photos (it gets the A-D rotation wrong)."
+  },
+  {
+   "key": "fischler1981",
+   "cite": "M. A. Fischler and R. C. Bolles, \"Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography,\" Communications of the ACM, vol. 24, no. 6, pp. 381-395, 1981.",
+   "url": "https://www.sri.com/publication/artificial-intelligence-pubs/random-sample-consensus-a-paradigm-for-model-fitting-with-applications-to-image-analysis-and-automated-cartography/",
+   "doi": "10.1145/358669.358692",
+   "used_for": "Robust fitting of homographies and essential matrices (RANSAC); Part B: RANSAC for the homography of every pair of photos."
+  },
+  {
+   "key": "hartley1997",
+   "cite": "R. I. Hartley, \"Self-calibration of stationary cameras,\" Int. J. Computer Vision, vol. 22, no. 1, pp. 5-23, 1997.",
+   "url": "https://link.springer.com/article/10.1023/A:1007957826135",
+   "doi": "10.1023/A:1007957826135",
+   "used_for": "A rotating camera's frames are related by H = K R K^-1; the focal length from the pan alone (analyze_flow.py)."
+  },
+  {
+   "key": "hz2004",
+   "cite": "R. Hartley and A. Zisserman, Multiple View Geometry in Computer Vision, 2nd ed. Cambridge University Press, 2004.",
+   "url": "https://www.cambridge.org/core/books/multiple-view-geometry-in-computer-vision/0B6F289C78B2B23F596CAA76D3D43F7A",
+   "doi": "10.1017/CBO9780511811685",
+   "used_for": "Homographies, the essential matrix and its decomposition, triangulation; Part B: the plane-induced homography and its DLT, linear triangulation, why the fundamental/essential matrix degenerates for a plane (sec. 11.9)."
+  },
+  {
+   "key": "lewis1995",
+   "cite": "J. P. Lewis, \"Fast normalized cross-correlation,\" Vision Interface, 1995 (expanded version online).",
+   "url": "https://scribblethink.org/Work/nvisionInterface/nip.html",
+   "doi": null,
+   "used_for": "Normalized cross-correlation template matching, the independent reference for Video 2 (two_frame_validation.py)."
+  },
+  {
+   "key": "savitzky1964",
+   "cite": "A. Savitzky and M. J. E. Golay, \"Smoothing and differentiation of data by simplified least squares procedures,\" Analytical Chemistry, vol. 36, no. 8, pp. 1627-1639, 1964.",
+   "url": "https://doi.org/10.1021/ac60214a047",
+   "doi": "10.1021/ac60214a047",
+   "used_for": "Smoothing the head-top height and its time derivative (analyze_flow.py)."
+  },
+  {
+   "key": "opencv_flow",
+   "cite": "OpenCV documentation, \"Optical Flow\" tutorial (cv.calcOpticalFlowPyrLK, cv.calcOpticalFlowFarneback), OpenCV 4.x.",
+   "url": "https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html",
+   "doi": null,
+   "used_for": "The OpenCV Lucas-Kanade implementation used as a cross-check, and the Farneback dense flow."
+  },
+  {
+   "key": "opencv_calib",
+   "cite": "OpenCV documentation, \"Camera Calibration and 3D Reconstruction\" (findChessboardCorners, calibrateCamera, findEssentialMat, decomposeEssentialMat, findHomography).",
+   "url": "https://docs.opencv.org/4.5.5/d9/d0c/group__calib3d.html",
+   "doi": null,
+   "used_for": "Board detection, calibration, essential matrix and homography estimation; Part B: undistort, findHomography (RANSAC), decomposeHomographyMat (cross-check), solvePnP with IPPE, SIFT."
+  },
+  {
+   "key": "ma2004",
+   "cite": "Y. Ma, S. Soatto, J. Košecká and S. S. Sastry, An Invitation to 3-D Vision: From Images to Geometric Models. Springer, 2004 (Interdisciplinary Applied Mathematics 26). Free draft at the first author's site.",
+   "url": "https://people.eecs.berkeley.edu/~yima/psfile/Book-MASKS.pdf",
+   "doi": "10.1007/978-0-387-21779-6",
+   "used_for": "Part B: decomposing the planar homography into R, t/d and n (sec. 5.3), implemented in partB/sfm.py decompose_homography()."
+  },
+  {
+   "key": "malis2007",
+   "cite": "E. Malis and M. Vargas, \"Deeper understanding of the homography decomposition for vision-based control,\" INRIA Research Report RR-6303, 2007.",
+   "url": "https://hal.archives-ouvertes.fr/inria-00174036v3",
+   "doi": null,
+   "used_for": "Part B: the algorithm inside OpenCV's decomposeHomographyMat, used to cross-check the own decomposition; the two physically possible solutions."
+  },
+  {
+   "key": "hartley1997b",
+   "cite": "R. I. Hartley, \"In defense of the eight-point algorithm,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 19, no. 6, pp. 580-593, 1997.",
+   "url": "https://doi.org/10.1109/34.601246",
+   "doi": "10.1109/34.601246",
+   "used_for": "Part B: normalizing the points (centroid 0, mean distance sqrt 2) before the homography DLT."
+  },
+  {
+   "key": "lowe2004",
+   "cite": "D. G. Lowe, \"Distinctive image features from scale-invariant keypoints,\" Int. J. Computer Vision, vol. 60, no. 2, pp. 91-110, 2004.",
+   "url": "https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf",
+   "doi": "10.1023/B:VISI.0000029664.99615.94",
+   "used_for": "Part B: SIFT features and the ratio test for matching the photos."
+  },
+  {
+   "key": "triggs2000",
+   "cite": "B. Triggs, P. F. McLauchlan, R. I. Hartley and A. W. Fitzgibbon, \"Bundle adjustment - a modern synthesis,\" in Vision Algorithms: Theory and Practice, LNCS 1883, pp. 298-372, Springer, 2000.",
+   "url": "https://hal.archives-ouvertes.fr/inria-00548290v1",
+   "doi": "10.1007/3-540-44480-7_21",
+   "used_for": "Part B: bundle adjustment: minimizing reprojection error over all cameras and points, robust costs, gauge freedom."
+  },
+  {
+   "key": "collins2014",
+   "cite": "T. Collins and A. Bartoli, \"Infinitesimal plane-based pose estimation,\" Int. J. Computer Vision, vol. 109, no. 3, pp. 252-286, 2014.",
+   "url": "https://link.springer.com/10.1007/s11263-014-0725-5",
+   "doi": "10.1007/s11263-014-0725-5",
+   "used_for": "Part B: the independent check, each camera's pose from its own photo of the known rectangle (cv2.solvePnP with SOLVEPNP_IPPE)."
+  },
+  {
+   "key": "scipy_ls",
+   "cite": "SciPy documentation, \"scipy.optimize.least_squares\" (trust-region reflective method, soft_l1 loss, jac_sparsity).",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html",
+   "doi": null,
+   "used_for": "Part B: the solver for the bundle adjustment, its robust soft-L1 loss rho(s) = 2(sqrt(1+s) - 1) and the sparse Jacobian."
+  },
+  {
+   "key": "opencv_phase",
+   "cite": "OpenCV documentation, \"Motion Analysis and Object Tracking\" (cv.phaseCorrelate, cv.createHanningWindow), OpenCV 4.x.",
+   "url": "https://docs.opencv.org/4.x/d7/df3/group__imgproc__motion.html",
+   "doi": null,
+   "used_for": "Part B: measuring how far apart the front-on (rectified) views of the panel are."
+  }
+ ]
+}

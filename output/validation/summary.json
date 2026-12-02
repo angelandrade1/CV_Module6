@@ -1,0 +1,3283 @@
+{
+ "videos": {
+  "v1": {
+   "file": "IMG_0468.mov",
+   "title": "Video 1: stationary camera",
+   "frames": 2087,
+   "duration_s": 69.56833333333333,
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "size_mb": 133.696888,
+   "renders": {
+    "dense": {
+     "file": "v1_dense.mp4",
+     "size_mb": 6.629939
+    },
+    "tracks": {
+     "file": "v1_tracks.mp4",
+     "size_mb": 6.972419
+    }
+   }
+  },
+  "v2": {
+   "file": "IMG_0470.mov",
+   "title": "Video 2: moving camera",
+   "frames": 1584,
+   "duration_s": 52.80166633333333,
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "size_mb": 102.111112,
+   "renders": {
+    "dense": {
+     "file": "v2_dense.mp4",
+     "size_mb": 4.677624
+    },
+    "tracks": {
+     "file": "v2_tracks.mp4",
+     "size_mb": 11.864392
+    }
+   }
+  }
+ },
+ "recordings": {
+  "_about": "Everything measured or noted while recording, as given by the student. Scripts read this file; nothing here is computed. Times are seconds from the start of each video (QuickTime player time). Lengths in meters unless the key says otherwise.",
+  "camera": {
+   "phone": "iPhone 17 Pro, main (1x) camera",
+   "mode": "Video, 1080p HD at 30 fps, SDR (BT.709); exposure and focus automatic",
+   "stabilisation": "unknown (left at the phone's default)"
+  },
+  "person": {
+   "height_barefoot_in": 66.0,
+   "sole_thickness_in": 1.0,
+   "_sole_note": "Assumed typical sneaker sole under the heel; the 5.75 in shoe height (sole to ankle collar) does not add to standing height. Change this value if measured."
+  },
+  "videos": {
+   "v1": {
+    "file": "videos/IMG_0468.mov",
+    "title": "Video 1: stationary camera",
+    "setup": "Phone on a gimbal at chest height, level, landscape; camera does not move.",
+    "segments": [
+     {
+      "id": "walk_across",
+      "start": 0.0,
+      "end": 13.41,
+      "label": "Walk across the frame, parallel to the image plane",
+      "note": "Starts at the left edge already walking; off-screen on the right at 8.25 s; walks back toward the middle by 13.41 s."
+     },
+     {
+      "id": "approach_retreat",
+      "start": 13.41,
+      "end": 29.5,
+      "label": "Walk toward the camera and back away",
+      "note": "Chest at the camera at 20 s; back away by 28.51 s; stands about 1.5 m away from 29.5 s."
+     },
+     {
+      "id": "board_flat",
+      "start": 30.96,
+      "end": 53.11,
+      "label": "Checkerboard held flat-on, moved side to side and up and down",
+      "note": "About 1.5 m from the camera."
+     },
+     {
+      "id": "board_tilt",
+      "start": 53.11,
+      "end": 69.6,
+      "label": "Checkerboard tilted to several angles (video-mode calibration)"
+     }
+    ],
+    "measurements": {
+     "walk_path_perpendicular_distance_m": 4.0,
+     "walk_path_length_between_tape_m": 5.84,
+     "_tape_note": "Tape marks are outside the frame and the recording starts mid-walk, so the time between the marks cannot be counted from frames. The walking speed is checked with the person's height as a ruler instead.",
+     "board_distance_m_approx": 1.5
+    },
+    "checkerboard": {
+     "inner_cols": 9,
+     "inner_rows": 6,
+     "square_mm": 25.0,
+     "source": "Module 2 printed board"
+    }
+   },
+   "v2": {
+    "file": "videos/IMG_0470.mov",
+    "title": "Video 2: moving camera",
+    "setup": "Hand-held while walking in the yard, with short still pauses between segments.",
+    "segments": [
+     {
+      "id": "forward",
+      "start": 0.0,
+      "end": 15.0,
+      "label": "Walk slowly toward the shed, camera facing forward",
+      "note": "Expected: focus of expansion; near things move faster."
+     },
+     {
+      "id": "turn",
+      "start": 15.0,
+      "end": 20.0,
+      "label": "Turn the camera 90 degrees to the side"
+     },
+     {
+      "id": "sideways",
+      "start": 20.0,
+      "end": 38.5,
+      "label": "Walk back to the start with the camera facing sideways",
+      "note": "Expected: motion parallax; nearer things move faster across the image."
+     },
+     {
+      "id": "pan",
+      "start": 38.5,
+      "end": 52.8,
+      "label": "Stand still and pan 90 degrees back toward the shed",
+      "note": "Expected: near-uniform flow, independent of depth."
+     }
+    ],
+    "measurements": {
+     "sideways_depths_m": {
+      "fence_top": 1.83,
+      "small_bare_tree": 3.81,
+      "other_bare_trees": 6.6
+     },
+     "turn_angle_deg": 90.0,
+     "pan_angle_deg": 90.0,
+     "_unexplained_note": "Also noted for the forward walk: '153, 110, 6 ft' (meaning not stated; not used)."
+    }
+   }
+  }
+ },
+ "calibration": {
+  "image_size": [
+   1920,
+   1080
+  ],
+  "model": "k1_k2",
+  "K": [
+   [
+    1567.141591868402,
+    0.0,
+    964.753988591356
+   ],
+   [
+    0.0,
+    1566.2708802579261,
+    536.4870397353804
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "dist": [
+   0.1270194644177821,
+   -0.3949850016847762,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fx": 1567.141591868402,
+  "fy": 1566.2708802579261,
+  "cx": 964.753988591356,
+  "cy": 536.4870397353804,
+  "std": {
+   "fx": 2.6345401832038884,
+   "fy": 2.6233083244613393,
+   "cx": 1.3611159395406407,
+   "cy": 1.0943635822197728,
+   "k1": 0.005168331379987234
+  },
+  "rms_px": 0.18204623300729972,
+  "per_view_rms_px": {
+   "median": 0.11654176629184732,
+   "max": 1.276691602797586
+  },
+  "hfov_deg": 62.98162634057925,
+  "vfov_deg": 38.04510435027891,
+  "frames_used": 139,
+  "frames_tilt_available": 493,
+  "frames_flat_available": 665,
+  "frames_fit": 70,
+  "frames_heldout": 69,
+  "model_comparison": [
+   {
+    "model": "k1",
+    "fit_rms_px": 0.21315373148950215,
+    "heldout_rms_px": 0.1522170752286911,
+    "fx": 1560.0172954835593,
+    "fy": 1559.3141270954277,
+    "cx": 939.6662105991311,
+    "cy": 543.4295132157094,
+    "dist": [
+     0.03214044190035096,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "model": "k1_k2",
+    "fit_rms_px": 0.2106010968497106,
+    "heldout_rms_px": 0.1479347199201584,
+    "fx": 1564.4094263585007,
+    "fy": 1563.5716678181047,
+    "cx": 958.7227252167083,
+    "cy": 538.0783369695471,
+    "dist": [
+     0.10561672495787477,
+     -0.3632016233648757,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "model": "k1_k2_p1_p2",
+    "fit_rms_px": 0.21037460266149455,
+    "heldout_rms_px": 0.14828689396381378,
+    "fx": 1564.3962797696338,
+    "fy": 1563.9807676920377,
+    "cx": 972.9285152886105,
+    "cy": 537.3430712848941,
+    "dist": [
+     0.09998822657759138,
+     -0.383720538368443,
+     -0.00028198345414727266,
+     0.004326931860786902,
+     0.0
+    ]
+   },
+   {
+    "model": "k1_centre",
+    "fit_rms_px": 0.21438917886003564,
+    "heldout_rms_px": 0.15140604972839355,
+    "fx": 1559.9027194507767,
+    "fy": 1558.6595524321526,
+    "cx": 960.0,
+    "cy": 540.0,
+    "dist": [
+     0.07144743709136475,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "tilt_deg": {
+   "median": 22.430644550407077,
+   "p90": 39.10883899179011,
+   "max": 42.51251064148683
+  },
+  "board_flat_distance_m": {
+   "median": 1.4024009998846505,
+   "p10": 1.386258921192808,
+   "p90": 1.427788714021077
+  },
+  "board_distance_stated_m": 1.5,
+  "photo_mode": {
+   "fx_photo": 1797.2571147485808,
+   "photo_size": [
+    2576,
+    1932
+   ],
+   "fx_photo_scaled": 1339.570520309501,
+   "crop_factor": 1.1698836068043075,
+   "hfov_photo_deg": 71.2543711719167,
+   "board_z_if_photo_scaled_mm": 1198.752586776983
+  }
+ },
+ "segments": [
+  {
+   "video": "v1",
+   "segment": "walk_across",
+   "label": "Walk across the frame, parallel to the image plane",
+   "start": 0.0,
+   "end": 13.41,
+   "frames": 403,
+   "median_px": 0.031157666817307472,
+   "p95_px": 3.048055410385132,
+   "dx_px": -0.004260724410414696,
+   "dy_px": 0.0002998442214448005,
+   "moving_share": 0.05674575617283951,
+   "aperture_share": 0.03725490196078431
+  },
+  {
+   "video": "v1",
+   "segment": "approach_retreat",
+   "label": "Walk toward the camera and back away",
+   "start": 13.41,
+   "end": 29.5,
+   "frames": 482,
+   "median_px": 0.05208452790975571,
+   "p95_px": 3.3772166967391968,
+   "dx_px": 0.0021614459110423923,
+   "dy_px": 2.0226325432304293e-05,
+   "moving_share": 0.1031442901234568,
+   "aperture_share": 0.054901960784313725
+  },
+  {
+   "video": "v1",
+   "segment": "board_flat",
+   "label": "Checkerboard held flat-on, moved side to side and up and down",
+   "start": 30.96,
+   "end": 53.11,
+   "frames": 665,
+   "median_px": 0.04510597512125969,
+   "p95_px": 3.952087879180908,
+   "dx_px": 0.00022110297868493944,
+   "dy_px": 0.00021451571956276894,
+   "moving_share": 0.08055748456790124,
+   "aperture_share": 0.07647058823529412
+  },
+  {
+   "video": "v1",
+   "segment": "board_tilt",
+   "label": "Checkerboard tilted to several angles (video-mode calibration)",
+   "start": 53.11,
+   "end": 69.6,
+   "frames": 492,
+   "median_px": 0.04037316329777241,
+   "p95_px": 0.2927486449480057,
+   "dx_px": -0.0009818229591473937,
+   "dy_px": 0.0011095941299572587,
+   "moving_share": 0.0017573302469135804,
+   "aperture_share": 0.07450980392156863
+  },
+  {
+   "video": "v2",
+   "segment": "forward",
+   "label": "Walk slowly toward the shed, camera facing forward",
+   "start": 0.0,
+   "end": 15.0,
+   "frames": 450,
+   "median_px": 1.1697771549224854,
+   "p95_px": 3.108899235725403,
+   "dx_px": 0.01562399324029684,
+   "dy_px": 0.2602905333042145,
+   "moving_share": 0.6075270061728395,
+   "aperture_share": 0.0196078431372549
+  },
+  {
+   "video": "v2",
+   "segment": "turn",
+   "label": "Turn the camera 90 degrees to the side",
+   "start": 15.0,
+   "end": 20.0,
+   "frames": 150,
+   "median_px": 18.75247287750244,
+   "p95_px": 22.294541358947754,
+   "dx_px": 18.72045612335205,
+   "dy_px": -0.3582070469856262,
+   "moving_share": 0.9930671296296296,
+   "aperture_share": 0.01764705882352941
+  },
+  {
+   "video": "v2",
+   "segment": "sideways",
+   "label": "Walk back to the start with the camera facing sideways",
+   "start": 20.0,
+   "end": 38.5,
+   "frames": 555,
+   "median_px": 2.033561944961548,
+   "p95_px": 4.502913475036621,
+   "dx_px": 1.852240800857544,
+   "dy_px": 0.2038484513759613,
+   "moving_share": 0.8549016203703703,
+   "aperture_share": 0.01568627450980392
+  },
+  {
+   "video": "v2",
+   "segment": "pan",
+   "label": "Stand still and pan 90 degrees back toward the shed",
+   "start": 38.5,
+   "end": 52.8,
+   "frames": 428,
+   "median_px": 8.475958824157715,
+   "p95_px": 10.134660720825195,
+   "dx_px": -8.454225063323975,
+   "dy_px": -0.252460315823555,
+   "moving_share": 0.9945042438271605,
+   "aperture_share": 0.00980392156862745
+  }
+ ],
+ "walk": {
+  "fx": 1567.141591868402,
+  "fy": 1566.2708802579261,
+  "cy": 536.4870397353804,
+  "Z_stated_m": 4.0,
+  "person_height_m": 1.7018,
+  "fps": 30.000300003000177,
+  "out": {
+   "t0": 0.8,
+   "t1": 8.0,
+   "n_frames": 199,
+   "direction": "left to right",
+   "px_per_frame_flow_median": 7.906864643096924,
+   "px_per_s_flow": 237.20831137602264,
+   "px_per_s_centroid": 254.4693344169645,
+   "flow_vs_centroid_pct": -6.783144649036011,
+   "limbs_px_per_frame_p90": 11.215740203857422,
+   "speed_flow": 0.6054547020048506,
+   "speed_centroid": 0.6495120434231526,
+   "head_y_median": 442.76653370200137,
+   "head_above_camera_m": 0.2393468644911425,
+   "sole_y_predicted": 1109.136479707736,
+   "feet_cut_share": 1.0,
+   "visible_h_px_median": 638.0,
+   "distance_upper_bound_m": 4.177868000035954
+  },
+  "back": {
+   "t0": 10.4,
+   "t1": 12.8,
+   "n_frames": 68,
+   "direction": "right to left",
+   "px_per_frame_flow_median": -8.544926643371582,
+   "px_per_s_flow": -256.35036280477675,
+   "px_per_s_centroid": -279.2329792212955,
+   "flow_vs_centroid_pct": -8.194811544228099,
+   "limbs_px_per_frame_p90": 12.261434078216553,
+   "speed_flow": 0.6543132136494361,
+   "speed_centroid": 0.712719209725993,
+   "head_y_median": 440.660567221159,
+   "head_above_camera_m": 0.24472515890339785,
+   "sole_y_predicted": 1107.0305132268936,
+   "feet_cut_share": 1.0,
+   "visible_h_px_median": 640.0,
+   "distance_upper_bound_m": 4.164812162535841
+  },
+  "head_above_camera_m": 0.24203601169727018,
+  "camera_height_m": 1.4597639883027298,
+  "background_frames": [
+   252,
+   291
+  ]
+ },
+ "approach": {
+  "n_compared": 227,
+  "corr_inverse_tau": 0.6754075632468662,
+  "median_ratio_tau": 1.368779212790366,
+  "sign_agreement": 0.973568281938326,
+  "approach_speed_head_m_s": 0.687266164780789,
+  "approach_speed_flow_m_s": 0.46609485362262243,
+  "retreat_speed_head_m_s": 0.6305121865580068,
+  "retreat_speed_flow_m_s": 0.592728311175944,
+  "Z_range_m": [
+   1.3689221594552845,
+   4.083688377379629
+  ],
+  "Z_end_m": null,
+  "Z_end_stated_m": 1.5,
+  "head_above_camera_m": 0.24203601169727018,
+  "fps": 30.000300003000177,
+  "head_lost_s": [
+   17.033333,
+   23.401667
+  ]
+ },
+ "aperture": {
+  "window": 15,
+  "n_pairs": 222,
+  "min_eig_threshold": 1.0,
+  "square_px_median": 28.11431212846221,
+  "corner": {
+   "n": 11988,
+   "err_median": 0.051006955835928715,
+   "err_p90": 0.11623691252751285,
+   "lam_min_median": 187.03201148998238,
+   "lam_max_median": 204.04190846400422,
+   "share_flagged": 0.0,
+   "err_median_unflagged": 0.051006955835928715
+  },
+  "edge": {
+   "n": 20646,
+   "err_median": 1.5604026505188373,
+   "err_p90": 6.538599617588047,
+   "lam_min_median": 0.34344219418369504,
+   "lam_max_median": 208.3749020869864,
+   "share_flagged": 0.9909425554586845,
+   "err_median_unflagged": 1.9863361395567667,
+   "err_along_median": 1.555144531426147,
+   "err_across_median": 0.0329910456621028
+  },
+  "blank": {
+   "n": 8880,
+   "err_median": 2.0927301970476466,
+   "err_p90": 6.705372208662528,
+   "lam_min_median": 0.07459350794383302,
+   "lam_max_median": 0.12203499907265719,
+   "share_flagged": 1.0,
+   "err_median_unflagged": null
+  }
+ },
+ "rotation": {
+  "turn": {
+   "total_angle_deg": 90.56441665958951,
+   "total_yaw_deg": 90.25544546824365,
+   "axis": [
+    -0.05913828344850457,
+    0.9982053248912756,
+    0.00942299259617192
+   ],
+   "moving_from_s": 15.1,
+   "moving_to_s": 21.466667,
+   "peak_deg_per_s": 29.554301484199915,
+   "h_resid_median": 0.21654846631582927
+  },
+  "pan": {
+   "total_angle_deg": 100.96109657823796,
+   "total_yaw_deg": -100.80873061301125,
+   "axis": [
+    0.04076139727269147,
+    -0.9977789959343957,
+    0.05268380932057707
+   ],
+   "moving_from_s": 38.001667,
+   "moving_to_s": 50.435,
+   "peak_deg_per_s": 14.120857448469463,
+   "h_resid_median": 0.15257072168496028,
+   "h_resid_p90": 0.35450213131742586
+  },
+  "forward": {
+   "h_resid_median": 0.15777186245695762,
+   "h_resid_p90": 0.423254099162543,
+   "n_pairs": 65
+  },
+  "sideways": {
+   "h_resid_median": 0.4793908941736653,
+   "h_resid_p90": 1.9833861587171902,
+   "n_pairs": 83
+  },
+  "self_calibration": {
+   "gap_frames": 10,
+   "n_pairs": 17,
+   "f_joint": 1479.0,
+   "f_per_pair_median": 1487.0,
+   "f_per_pair_q25": 1451.0,
+   "f_per_pair_q75": 1497.0,
+   "f_checkerboard": 1567.141591868402,
+   "cost_curve": {
+    "f": [
+     900.0,
+     920.0,
+     940.0,
+     960.0,
+     980.0,
+     1000.0,
+     1020.0,
+     1040.0,
+     1060.0,
+     1080.0,
+     1100.0,
+     1120.0,
+     1140.0,
+     1160.0,
+     1180.0,
+     1200.0,
+     1220.0,
+     1240.0,
+     1260.0,
+     1280.0,
+     1300.0,
+     1320.0,
+     1340.0,
+     1360.0,
+     1380.0,
+     1400.0,
+     1420.0,
+     1440.0,
+     1460.0,
+     1480.0,
+     1500.0,
+     1520.0,
+     1540.0,
+     1560.0,
+     1580.0,
+     1600.0,
+     1620.0,
+     1640.0,
+     1660.0,
+     1680.0,
+     1700.0,
+     1720.0,
+     1740.0,
+     1760.0,
+     1780.0,
+     1800.0,
+     1820.0,
+     1840.0,
+     1860.0,
+     1880.0,
+     1900.0,
+     1920.0,
+     1940.0,
+     1960.0,
+     1980.0,
+     2000.0,
+     2020.0,
+     2040.0,
+     2060.0,
+     2080.0,
+     2100.0,
+     2120.0,
+     2140.0,
+     2160.0,
+     2180.0,
+     2200.0,
+     2220.0,
+     2240.0,
+     2260.0,
+     2280.0,
+     2300.0,
+     2320.0,
+     2340.0,
+     2360.0,
+     2380.0,
+     2400.0,
+     2420.0,
+     2440.0,
+     2460.0,
+     2480.0,
+     2500.0,
+     2520.0,
+     2540.0,
+     2560.0,
+     2580.0,
+     2600.0
+    ],
+    "cost": [
+     0.04201478212389168,
+     0.04008260386521493,
+     0.0382132205380278,
+     0.03640288295049955,
+     0.03464816056732965,
+     0.03294591333811706,
+     0.031293267993560164,
+     0.02968759837007226,
+     0.028126509452271797,
+     0.026607824973339654,
+     0.025129578596845795,
+     0.023690008937064126,
+     0.022287558985347664,
+     0.020920880943723588,
+     0.019588848101420225,
+     0.018290576359802052,
+     0.01702545955314231,
+     0.015793225259490472,
+     0.014594022169842171,
+     0.013428557917854037,
+     0.012298320959057897,
+     0.011205948960048442,
+     0.010155865301084886,
+     0.009155427538335937,
+     0.008217056333794586,
+     0.007361969771326428,
+     0.006624753691438467,
+     0.00605253685631142,
+     0.005692638338554767,
+     0.005577138439118349,
+     0.005710399510907716,
+     0.006062724934066654,
+     0.00658602274497251,
+     0.00723230278496004,
+     0.007962123131975767,
+     0.008746814053602269,
+     0.00956695366345602,
+     0.010409697687484634,
+     0.011266526511252553,
+     0.012131707744774395,
+     0.013001317468785871,
+     0.013872625550624436,
+     0.01474370611148322,
+     0.015613186267232789,
+     0.01648008071275699,
+     0.017343680551784396,
+     0.018203477094645627,
+     0.019059108654544014,
+     0.019910322765764463,
+     0.020756948933934528,
+     0.021598878702642516,
+     0.022436050883672443,
+     0.02326844048535118,
+     0.024096050325572545,
+     0.024918904618334677,
+     0.025737044027878166,
+     0.02655052182590681,
+     0.027359400886110607,
+     0.02816375132003862,
+     0.028963648608350247,
+     0.02975917211764935,
+     0.030550403919563273,
+     0.03133742784828093,
+     0.032120328747335024,
+     0.032899191867382355,
+     0.03367410238504871,
+     0.03444514501926412,
+     0.03521240372640857,
+     0.03597596145938307,
+     0.036735899978685455,
+     0.037492299705894586,
+     0.0382452396118061,
+     0.03899479713292092,
+     0.03974104811115538,
+     0.04048406675257357,
+     0.04122392560169953,
+     0.04196069552857476,
+     0.0426944457262228,
+     0.04342524371658859,
+     0.04415315536335034,
+     0.04487824489027317,
+     0.04560057490400219,
+     0.04632020642037263,
+     0.04703719889347326,
+     0.047751610246825144,
+     0.04846349690614337
+    ]
+   }
+  },
+  "stated_angles_deg": {
+   "turn": 90.0,
+   "pan": 90.0
+  }
+ },
+ "foe": {
+  "gap_frames": 5,
+  "n_pairs": 42,
+  "n_forward": 42,
+  "foe_x_median": 954.75517807653,
+  "foe_y_median": 580.1212939172353,
+  "foe_x_iqr": [
+   692.5347161927218,
+   1192.9243604633234
+  ],
+  "foe_y_iqr": [
+   417.40636030273026,
+   668.9531049781674
+  ],
+  "image_centre": [
+   964.753988591356,
+   536.4870397353804
+  ],
+  "radial_cos_median": 0.9989265579779611,
+  "radial_cos_raw_median": 0.3611699412192877,
+  "rot_deg_per_pair_median": 0.20255339717711945,
+  "heading_deg": [
+   -0.3655584613889761,
+   1.5957725886938658
+  ],
+  "example_frame": 365
+ },
+ "parallax": {
+  "frame": 1020,
+  "time_s": 34.0,
+  "objects": [
+   {
+    "name": "Thin bare tree on the fence line (right)",
+    "box": [
+     1690,
+     380,
+     1770,
+     1000
+    ],
+    "depth_m": 1.83,
+    "role": "reference",
+    "note": "Stands where the wire fence runs; the fence wires themselves are horizontal and give no usable points (aperture problem)."
+   },
+   {
+    "name": "Multi-stem bare tree (left)",
+    "box": [
+     0,
+     0,
+     800,
+     850
+    ],
+    "depth_m": 3.81,
+    "role": "test"
+   },
+   {
+    "name": "Distant woods (upper right)",
+    "box": [
+     1350,
+     0,
+     1920,
+     400
+    ],
+    "depth_m": null,
+    "role": "far"
+   }
+  ],
+  "per_gap": [
+   {
+    "gap": 2,
+    "t": [
+     0.9999351935086397,
+     -0.009486719976065006,
+     0.006293721231126415
+    ],
+    "rot_deg": 0.08054339876722917,
+    "n": 3944,
+    "median_parallax": {
+     "Thin bare tree on the fence line (right)": 8.34241036306658,
+     "Multi-stem bare tree (left)": 3.7784659146049036,
+     "Distant woods (upper right)": -0.5068777251713789
+    },
+    "n_per_object": {
+     "Thin bare tree on the fence line (right)": 34,
+     "Multi-stem bare tree (left)": 1544,
+     "Distant woods (upper right)": 686
+    }
+   },
+   {
+    "gap": 3,
+    "t": [
+     0.999118160719756,
+     0.011973949368429338,
+     0.040243328099127416
+    ],
+    "rot_deg": 0.11830370438502434,
+    "n": 3906,
+    "median_parallax": {
+     "Thin bare tree on the fence line (right)": 15.799276888789947,
+     "Multi-stem bare tree (left)": 7.970403334819023,
+     "Distant woods (upper right)": 1.4340546606568763
+    },
+    "n_per_object": {
+     "Thin bare tree on the fence line (right)": 34,
+     "Multi-stem bare tree (left)": 1540,
+     "Distant woods (upper right)": 669
+    }
+   },
+   {
+    "gap": 4,
+    "t": [
+     0.9952968711941225,
+     0.08293499492272001,
+     -0.0500592130217707
+    ],
+    "rot_deg": 0.15265514660350793,
+    "n": 3885,
+    "median_parallax": {
+     "Thin bare tree on the fence line (right)": 21.915450324747226,
+     "Multi-stem bare tree (left)": 11.002711108923874,
+     "Distant woods (upper right)": 1.95100348636424
+    },
+    "n_per_object": {
+     "Thin bare tree on the fence line (right)": 34,
+     "Multi-stem bare tree (left)": 1537,
+     "Distant woods (upper right)": 661
+    }
+   },
+   {
+    "gap": 5,
+    "t": [
+     0.9918518130225865,
+     -0.02467831524160841,
+     -0.12498384599876901
+    ],
+    "rot_deg": 0.17098979984115137,
+    "n": 3870,
+    "median_parallax": {
+     "Thin bare tree on the fence line (right)": 24.63434137609285,
+     "Multi-stem bare tree (left)": 11.313073646695553,
+     "Distant woods (upper right)": 0.09551520429843013
+    },
+    "n_per_object": {
+     "Thin bare tree on the fence line (right)": 34,
+     "Multi-stem bare tree (left)": 1530,
+     "Distant woods (upper right)": 660
+    }
+   },
+   {
+    "gap": 6,
+    "t": [
+     0.977152232648053,
+     -0.05811773088335453,
+     -0.2044403179118427
+    ],
+    "rot_deg": 0.22265374211396344,
+    "n": 3849,
+    "median_parallax": {
+     "Thin bare tree on the fence line (right)": 28.10602114021443,
+     "Multi-stem bare tree (left)": 12.579200508545682,
+     "Distant woods (upper right)": -0.9784853068527024
+    },
+    "n_per_object": {
+     "Thin bare tree on the fence line (right)": 34,
+     "Multi-stem bare tree (left)": 1528,
+     "Distant woods (upper right)": 654
+    }
+   }
+  ],
+  "predictions": [
+   {
+    "object": "Multi-stem bare tree (left)",
+    "far_depth_assumed_m": 30.0,
+    "predicted_depth_m": 3.7327905588592305,
+    "per_gap": [
+     3.5484453795711812,
+     3.7480316718959563,
+     3.759750054855714,
+     3.7327905588592305,
+     3.669445048049479
+    ],
+    "measured_depth_m": 3.81
+   },
+   {
+    "object": "Multi-stem bare tree (left)",
+    "far_depth_assumed_m": 1000000000.0,
+    "predicted_depth_m": 4.003193032368826,
+    "per_gap": [
+     3.7789728271963816,
+     4.021871832477259,
+     4.036248093407199,
+     4.003193032368826,
+     3.9257914227614163
+    ],
+    "measured_depth_m": 3.81
+   }
+  ],
+  "inverse_depth_ratio_measured": 2.187537180911769,
+  "inverse_depth_ratio_expected": 2.081967213114754,
+  "identification_note": "Image regions (x1, y1, x2, y2 in full-resolution pixels of frame 'time_s') used by analyze_flow.py to test that sideways-translation parallax is proportional to inverse depth. The identification of WHICH object is at which measured distance was made by looking at the video and is the one thing here that is not measured: edit 'depth_m' or the boxes if it is wrong. 'reference' marks the object whose measured depth sets the scale; 'far' marks the distant woods used as the zero-parallax reference (assumed depth range in 'far_depth_m')."
+ },
+ "tracking": {
+  "board": {
+   "n_pairs": 1198,
+   "n_corners": 64692,
+   "motion": {
+    "median": 3.5803287649182325,
+    "p90": 6.561077508672066,
+    "max": 46.59390274456522
+   },
+   "reference_noise_px": 0.10587310194320194,
+   "solvers": {
+    "single": {
+     "n": 64692,
+     "median": 2.1530423294366043,
+     "p90": 5.163214686761653,
+     "p99": 14.642781285825647,
+     "max": 46.63343532639102,
+     "share_below_0_1": 0.2739751437581154,
+     "share_below_0_25": 0.43329932603722254,
+     "share_over_1": 0.5381809188153095
+    },
+    "iterative": {
+     "n": 64692,
+     "median": 0.06897125192943784,
+     "p90": 0.13952791373552198,
+     "p99": 0.27582663922381295,
+     "max": 56.98909466980698,
+     "share_below_0_1": 0.7316051443764299,
+     "share_below_0_25": 0.9886848451122241,
+     "share_over_1": 0.008903728436282694
+    },
+    "pyramidal": {
+     "n": 64692,
+     "median": 0.06907681952481418,
+     "p90": 0.139481016988259,
+     "p99": 0.2601207612728479,
+     "max": 108.30461433358244,
+     "share_below_0_1": 0.731156866382242,
+     "share_below_0_25": 0.9894268224819143,
+     "share_over_1": 0.008177208928461015
+    },
+    "opencv": {
+     "n": 64692,
+     "median": 0.06977163029391625,
+     "p90": 0.14086727234510588,
+     "p99": 0.25696455938842616,
+     "max": 108.83437590126925,
+     "share_below_0_1": 0.7249273480492179,
+     "share_below_0_25": 0.9892104124157547,
+     "share_over_1": 0.007914425276695728
+    }
+   },
+   "mine_vs_opencv_median_px": null,
+   "by_motion": [
+    {
+     "lo": 0,
+     "hi": 0.5,
+     "single": 0.07229976335033911,
+     "iterative": 0.057728520908774256,
+     "pyramidal": 0.057851648495818225,
+     "opencv": 0.0586848726987623,
+     "n": 16552
+    },
+    {
+     "lo": 0.5,
+     "hi": 1,
+     "single": 0.08787419927142613,
+     "iterative": 0.07418179460919386,
+     "pyramidal": 0.07438676568152015,
+     "opencv": 0.0750725786193322,
+     "n": 7874
+    },
+    {
+     "lo": 1,
+     "hi": 2,
+     "single": 0.11803259888660717,
+     "iterative": 0.06734807923026173,
+     "pyramidal": 0.06710054638015443,
+     "opencv": 0.06799252358766592,
+     "n": 4672
+    },
+    {
+     "lo": 2,
+     "hi": 4,
+     "single": 1.8992705166459234,
+     "iterative": 0.07384254294516468,
+     "pyramidal": 0.07395418691317882,
+     "opencv": 0.07488491680007509,
+     "n": 5094
+    },
+    {
+     "lo": 4,
+     "hi": 8,
+     "single": 3.9007312463306194,
+     "iterative": 0.07240924062228533,
+     "pyramidal": 0.0723520169810111,
+     "opencv": 0.07313265641768642,
+     "n": 27894
+    },
+    {
+     "lo": 8,
+     "hi": 100,
+     "single": 9.006325163531063,
+     "iterative": 0.08638581502736506,
+     "pyramidal": 0.08568934633358644,
+     "opencv": 0.08570647017146694,
+     "n": 2606
+    }
+   ],
+   "failures": {
+    "n": 529,
+    "frames": [
+     888,
+     889,
+     890,
+     891,
+     892,
+     893,
+     894,
+     895,
+     896,
+     897,
+     898,
+     899,
+     900,
+     901,
+     902,
+     904,
+     905,
+     906,
+     910,
+     911,
+     1172,
+     1173,
+     1186,
+     1187,
+     1188,
+     1189,
+     1193,
+     1195,
+     1196,
+     1199,
+     1200,
+     1201,
+     1204,
+     1205,
+     1206,
+     1210,
+     1211,
+     1212,
+     1213,
+     1214,
+     1215,
+     1226,
+     1227,
+     1328,
+     1329,
+     1331,
+     1332,
+     1334,
+     1335,
+     1336,
+     1337,
+     1338,
+     1341,
+     1342,
+     1343,
+     1345,
+     1346,
+     1356,
+     1357,
+     1358,
+     1364,
+     1365,
+     1366,
+     1369,
+     1370,
+     1371,
+     1372,
+     1373,
+     1374,
+     1375,
+     1376,
+     1377,
+     1378,
+     1380,
+     1381,
+     1382,
+     1383,
+     1390,
+     1391,
+     1392
+    ],
+    "corners": [
+     [
+      888,
+      1,
+      81.4,
+      42.82
+     ],
+     [
+      888,
+      2,
+      74.15,
+      43.2
+     ],
+     [
+      888,
+      3,
+      85.22,
+      43.85
+     ],
+     [
+      888,
+      4,
+      78.09,
+      44.43
+     ],
+     [
+      888,
+      5,
+      89.12,
+      44.86
+     ],
+     [
+      888,
+      6,
+      26.67,
+      45.57
+     ],
+     [
+      888,
+      9,
+      54.65,
+      38.72
+     ],
+     [
+      888,
+      10,
+      79.75,
+      38.97
+     ],
+     [
+      888,
+      11,
+      81.29,
+      39.53
+     ],
+     [
+      888,
+      12,
+      83.15,
+      40.04
+     ],
+     [
+      888,
+      13,
+      84.79,
+      40.58
+     ],
+     [
+      888,
+      14,
+      29.59,
+      40.92
+     ],
+     [
+      888,
+      15,
+      29.13,
+      41.35
+     ],
+     [
+      888,
+      18,
+      54.33,
+      35.14
+     ],
+     [
+      888,
+      19,
+      55.21,
+      35.54
+     ],
+     [
+      888,
+      20,
+      55.95,
+      35.75
+     ],
+     [
+      888,
+      21,
+      56.67,
+      36.26
+     ],
+     [
+      888,
+      22,
+      57.66,
+      36.67
+     ],
+     [
+      888,
+      23,
+      29.16,
+      36.95
+     ],
+     [
+      888,
+      27,
+      53.63,
+      31.64
+     ],
+     [
+      888,
+      28,
+      78.3,
+      32.0
+     ],
+     [
+      888,
+      29,
+      79.88,
+      32.18
+     ],
+     [
+      888,
+      30,
+      81.45,
+      32.65
+     ],
+     [
+      888,
+      31,
+      83.01,
+      32.97
+     ],
+     [
+      888,
+      32,
+      28.97,
+      33.17
+     ],
+     [
+      888,
+      33,
+      29.45,
+      33.89
+     ],
+     [
+      888,
+      36,
+      36.37,
+      28.43
+     ],
+     [
+      888,
+      37,
+      36.64,
+      28.66
+     ],
+     [
+      888,
+      38,
+      36.84,
+      28.88
+     ],
+     [
+      888,
+      39,
+      38.11,
+      29.07
+     ],
+     [
+      888,
+      40,
+      27.96,
+      29.26
+     ],
+     [
+      888,
+      41,
+      26.72,
+      29.76
+     ],
+     [
+      888,
+      42,
+      28.3,
+      30.3
+     ],
+     [
+      888,
+      45,
+      34.69,
+      25.07
+     ],
+     [
+      888,
+      46,
+      41.55,
+      25.38
+     ],
+     [
+      888,
+      47,
+      35.62,
+      25.51
+     ],
+     [
+      888,
+      48,
+      35.15,
+      25.74
+     ],
+     [
+      888,
+      49,
+      1.11,
+      26.28
+     ],
+     [
+      888,
+      51,
+      5.59,
+      28.46
+     ],
+     [
+      889,
+      0,
+      54.91,
+      39.3
+     ]
+    ]
+   },
+   "named_pairs": [
+    {
+     "percentile": 10,
+     "frame": 1284,
+     "t": 42.801667,
+     "motion_px": 3.169765213302636,
+     "err": {
+      "single": 1.6570763255696428,
+      "iterative": 0.07121402565499658,
+      "pyramidal": 0.07075095666055611,
+      "opencv": 0.07122672922337095
+     }
+    },
+    {
+     "percentile": 50,
+     "frame": 1531,
+     "t": 51.035,
+     "motion_px": 5.115714177101733,
+     "err": {
+      "single": 3.6454417865092936,
+      "iterative": 0.062073330405342686,
+      "pyramidal": 0.061700712908876285,
+      "opencv": 0.061624826811931675
+     }
+    },
+    {
+     "percentile": 90,
+     "frame": 1156,
+     "t": 38.535,
+     "motion_px": 7.00932778169383,
+     "err": {
+      "single": 5.6204007104386555,
+      "iterative": 0.06505566418985444,
+      "pyramidal": 0.06577637647666976,
+      "opencv": 0.06618628265586739
+     }
+    }
+   ]
+  },
+  "v2": {
+   "pan": {
+    "frame": 1343,
+    "t": 44.768333,
+    "n_points": 400,
+    "n_reference": 226,
+    "motion_median_px": 8.897013568553454,
+    "err_single": {
+     "median": 8.576961762000622,
+     "p90": 9.71583693905334,
+     "max": 10.860253532361263
+    },
+    "err_iterative": {
+     "median": 4.308677443735149,
+     "p90": 11.146496093573035,
+     "max": 17.481489448671926
+    },
+    "err_pyramidal": {
+     "median": 0.06672137156724073,
+     "p90": 0.15256344490666976,
+     "max": 213.41488739006775
+    },
+    "err_opencv": {
+     "median": 0.06653622463686856,
+     "p90": 0.1487623737439882,
+     "max": 0.2964048442922871
+    },
+    "homography_reference": {
+     "inliers": 0.9690265486725663,
+     "err_pyramidal_median": 0.1344296929289797,
+     "err_pyramidal_p90": 0.2736705832520865,
+     "ncc_vs_homography_median": 0.14068816328412856
+    }
+   },
+   "sideways": {
+    "frame": 709,
+    "t": 23.633333,
+    "n_points": 400,
+    "n_reference": 217,
+    "motion_median_px": 1.9862866927170304,
+    "err_single": {
+     "median": 1.0327390669639875,
+     "p90": 4.044676888115535,
+     "max": 4.752521589979782
+    },
+    "err_iterative": {
+     "median": 0.0822126695642049,
+     "p90": 0.22024250707851045,
+     "max": 8.062669255480214
+    },
+    "err_pyramidal": {
+     "median": 0.07588400170138292,
+     "p90": 0.17463312379276083,
+     "max": 0.4169207163804392
+    },
+    "err_opencv": {
+     "median": 0.07589210582008639,
+     "p90": 0.17348773158597974,
+     "max": 0.44209997791390276
+    }
+   }
+  }
+ },
+ "failures": {
+  "n": 529,
+  "n_pairs": 80,
+  "opencv_also": 512,
+  "motion_median_px": 29.38299652128763,
+  "motion_median_all_px": 3.5803287649182325,
+  "share_border": 0.5614366729678639,
+  "worst_frames": [
+   892,
+   891,
+   890,
+   893,
+   889,
+   894
+  ]
+ },
+ "partB": {
+  "params": {
+   "max_features": 8000,
+   "ratio": 0.75,
+   "mask_grow": 0.06,
+   "ransac_px": 2.0,
+   "ba_loss_px": 1.0,
+   "inlier_px": 3.0,
+   "edge_search_px": 10.0,
+   "edge_sigma_px": 1.5,
+   "corner_max_shift_px": 15.0,
+   "reference_view": "A",
+   "gauge_view": "B"
+  },
+  "object": {
+   "name": "Trix cereal box, standing upright against the wall on a desk",
+   "plane": "the front panel (the rabbit side)",
+   "width_cm": 19.5,
+   "height_cm": 28.5,
+   "depth_cm": 5.0,
+   "note": "Measured with a ruler. Only the width is used by the reconstruction (to set its scale); the height is the check."
+  },
+  "frame": {
+   "origin": "bottom-left corner of the front panel, where it meets the desk",
+   "x": "right, along the bottom edge of the panel",
+   "y": "up, along the left edge of the panel",
+   "z": "out of the panel, towards the camera ('back')"
+  },
+  "intrinsics": {
+   "K": [
+    [
+     1797.2571147485808,
+     0.0,
+     1264.083727937833
+    ],
+    [
+     0.0,
+     1792.0753432749852,
+     966.8019363114661
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "dist_coeffs": {
+    "k1": 0.17552480341847568,
+    "k2": -0.6195192883245477,
+    "p1": -0.0017901318648320536,
+    "p2": -0.002466288937049001,
+    "k3": 0.6170682637414362
+   },
+   "image_size": {
+    "width": 2576,
+    "height": 1932
+   },
+   "fx": 1797.2571147485808,
+   "fy": 1792.0753432749852,
+   "cx": 1264.083727937833,
+   "cy": 966.8019363114661,
+   "calibration_rms_px": 0.980676049624673,
+   "fov_deg": {
+    "horizontal": 71.2543711719167,
+    "vertical": 56.65287208473909
+   }
+  },
+  "pairs": [
+   {
+    "pair": "A-B",
+    "keypoints": [
+     3822,
+     2894
+    ],
+    "matches": 151,
+    "inliers": 56,
+    "inlier_fraction": 0.3708609271523179,
+    "rms_px": 1.0157687825382598,
+    "median_px": 0.8591295257759944,
+    "opencv_vs_own_max_px": 0.5557275020483602,
+    "H": [
+     [
+      0.7517134230957124,
+      -0.39344711359164186,
+      833.7521288833663
+     ],
+     [
+      0.04694602823791385,
+      0.46569992109187974,
+      360.405091732351
+     ],
+     [
+      0.00023144025200494956,
+      -0.0002788443093639638,
+      1.0
+     ]
+    ]
+   },
+   {
+    "pair": "A-C",
+    "keypoints": [
+     3822,
+     3935
+    ],
+    "matches": 521,
+    "inliers": 301,
+    "inlier_fraction": 0.5777351247600768,
+    "rms_px": 0.9058881575810593,
+    "median_px": 0.6837217806112528,
+    "opencv_vs_own_max_px": 0.4795347412514557,
+    "H": [
+     [
+      0.26579792722177426,
+      -0.2265121615714768,
+      727.2042922972269
+     ],
+     [
+      -0.010612745819419482,
+      0.3315923963162731,
+      288.1813575805579
+     ],
+     [
+      -8.931433080103947e-05,
+      -0.00019110422596947628,
+      1.0
+     ]
+    ]
+   },
+   {
+    "pair": "A-D",
+    "keypoints": [
+     3822,
+     3084
+    ],
+    "matches": 900,
+    "inliers": 659,
+    "inlier_fraction": 0.7322222222222222,
+    "rms_px": 0.9793919088671912,
+    "median_px": 0.745589113546326,
+    "opencv_vs_own_max_px": 0.42336508745206985,
+    "H": [
+     [
+      0.39170380503640323,
+      -0.2958812607950695,
+      807.5449008585022
+     ],
+     [
+      0.003571450206831328,
+      0.2461643446674714,
+      444.87411067229357
+     ],
+     [
+      8.29652115560939e-06,
+      -0.00022616421377414067,
+      1.0
+     ]
+    ]
+   },
+   {
+    "pair": "B-C",
+    "keypoints": [
+     2894,
+     3935
+    ],
+    "matches": 158,
+    "inliers": 67,
+    "inlier_fraction": 0.4240506329113924,
+    "rms_px": 0.8875703829600494,
+    "median_px": 0.6775168667162594,
+    "opencv_vs_own_max_px": 0.30213750958458374,
+    "H": [
+     [
+      0.1270431169690499,
+      -0.026747342373950225,
+      397.3571185273454
+     ],
+     [
+      -0.058533970283981475,
+      0.46040471093923485,
+      77.88691982957444
+     ],
+     [
+      -0.00037930566796962625,
+      -2.5609157733117574e-05,
+      1.0
+     ]
+    ]
+   },
+   {
+    "pair": "B-D",
+    "keypoints": [
+     2894,
+     3084
+    ],
+    "matches": 295,
+    "inliers": 114,
+    "inlier_fraction": 0.3864406779661017,
+    "rms_px": 1.0336964582272754,
+    "median_px": 0.8508790852227779,
+    "opencv_vs_own_max_px": 0.589070001898085,
+    "H": [
+     [
+      0.3501526501648575,
+      0.010302647498144942,
+      313.07217643610596
+     ],
+     [
+      -0.08145466855074626,
+      0.5037261113019915,
+      223.98107249988124
+     ],
+     [
+      -0.0002723336567860087,
+      -4.446373062428099e-06,
+      1.0
+     ]
+    ]
+   },
+   {
+    "pair": "C-D",
+    "keypoints": [
+     3935,
+     3084
+    ],
+    "matches": 1063,
+    "inliers": 656,
+    "inlier_fraction": 0.6171213546566322,
+    "rms_px": 0.9643878249180773,
+    "median_px": 0.7456186102914095,
+    "opencv_vs_own_max_px": 1.8456656081680916,
+    "H": [
+     [
+      1.648635737082813,
+      -0.08336463390600769,
+      -157.40319326572185
+     ],
+     [
+      0.09687965107129988,
+      1.0496925241128947,
+      176.62423593828476
+     ],
+     [
+      0.00033155545679809797,
+      -3.996029963168963e-05,
+      1.0
+     ]
+    ]
+   }
+  ],
+  "decomposition": {
+   "B": {
+    "sigma_sq": [
+     5.077731306532119,
+     0.9999999999999996,
+     0.4579829459545949
+    ],
+    "H_L": [
+     [
+      0.7804780384579427,
+      -0.06943158302077786,
+      0.10448310185846509
+     ],
+     [
+      -0.3014155110236827,
+      1.2498551813762866,
+      -0.11289619976866969
+     ],
+     [
+      0.7070527733094197,
+      -0.8494166612867489,
+      1.7388685100776666
+     ]
+    ],
+    "solutions": [
+     {
+      "R": [
+       [
+        0.9522424562452183,
+        -0.18413153734002802,
+        0.2435772597778224
+       ],
+       [
+        0.12662321095750045,
+        0.964021697989083,
+        0.23372789361361668
+       ],
+       [
+        -0.27785043993286573,
+        -0.19172308875835442,
+        0.9412977160633453
+       ]
+      ],
+      "t_over_d": [
+       -0.24901060119186694,
+       -0.6205370173113284,
+       1.427835545945253
+      ],
+      "n": [
+       0.6897875711521543,
+       -0.4606227757784179,
+       0.5585872940894718
+      ],
+      "rotation_deg": 21.754424458717583,
+      "visible": 1.0
+     },
+     {
+      "R": [
+       [
+        0.7296248146526764,
+        0.4213674190901839,
+        -0.5386066542221015
+       ],
+       [
+        -0.2651992451577768,
+        0.9003216451104689,
+        0.3450946184937182
+       ],
+       [
+        0.6303308577332973,
+        -0.10895151891945869,
+        0.7686433349183157
+       ]
+      ],
+      "t_over_d": [
+       0.810576427747728,
+       -0.5772702144580211,
+       1.2229111864332896
+      ],
+      "n": [
+       0.06273711159670387,
+       -0.6054938008433073,
+       0.7933733748802194
+      ],
+      "rotation_deg": 45.6295391450369,
+      "visible": 1.0
+     }
+    ],
+    "chosen": 1,
+    "opencv_check": {
+     "rotation_diff_deg": 0.0,
+     "normal_diff_deg": 0.0,
+     "t_over_d_diff": 1.6050308076832566e-15
+    }
+   },
+   "C": {
+    "sigma_sq": [
+     4.461266886630764,
+     1.0,
+     0.7713290735764499
+    ],
+    "H_L": [
+     [
+      0.9203967406149721,
+      0.03649557175727724,
+      -0.05897746965781943
+     ],
+     [
+      0.1846037592300608,
+      1.2549527605476027,
+      -0.11347742596253094
+     ],
+     [
+      -0.39013291753714163,
+      -0.8323534632332611,
+      1.7069790405725467
+     ]
+    ],
+    "solutions": [
+     {
+      "R": [
+       [
+        0.9116686699213696,
+        -0.2620489679131709,
+        0.3165289476484626
+       ],
+       [
+        0.17553670529511997,
+        0.9448132648675194,
+        0.2766130141994638
+       ],
+       [
+        -0.37154690333514484,
+        -0.19661697013742357,
+        0.9073558649593025
+       ]
+      ],
+      "t_over_d": [
+       -0.47980213715996717,
+       -0.4984368262413347,
+       1.021715983801526
+      ],
+      "n": [
+       -0.018190979192518192,
+       -0.6222242806953415,
+       0.7826276463230661
+      ],
+      "rotation_deg": 28.125287387988905,
+      "visible": 1.0
+     },
+     {
+      "R": [
+       [
+        0.9837779063231852,
+        0.1068741694981284,
+        -0.14407964090896128
+       ],
+       [
+        -0.07164978698778914,
+        0.9704082109576018,
+        0.23059534282086216
+       ],
+       [
+        0.1644607523239947,
+        -0.21653132798778058,
+        0.9623236695337354
+       ]
+      ],
+      "t_over_d": [
+       0.1273290961962708,
+       -0.5147985536779126,
+       1.1141466072852781
+      ],
+      "n": [
+       -0.4977744097901581,
+       -0.5527298931924127,
+       0.6683638994810867
+      ],
+      "rotation_deg": 16.61356827874374,
+      "visible": 1.0
+     }
+    ],
+    "chosen": 0,
+    "opencv_check": {
+     "rotation_diff_deg": 4.00455336570039e-06,
+     "normal_diff_deg": 0.0,
+     "t_over_d_diff": 2.1891672523437052e-14
+    }
+   },
+   "D": {
+    "sigma_sq": [
+     5.977081405306301,
+     1.0000000000000016,
+     0.9721030665457188
+    ],
+    "H_L": [
+     [
+      1.000108382983547,
+      -0.026134855512225896,
+      0.022904859151487465
+     ],
+     [
+      -0.011707243859110678,
+      1.2194408102740213,
+      -0.11442539656151636
+     ],
+     [
+      0.03911846757916121,
+      -1.0632998402451903,
+      2.077343761976499
+     ]
+    ],
+    "solutions": [
+     {
+      "R": [
+       [
+        0.9996698764737149,
+        -0.021159821755692133,
+        0.014573949852261348
+       ],
+       [
+        0.014122702306995201,
+        0.9263896212396089,
+        0.37630150004894086
+       ],
+       [
+        -0.021463628551036586,
+        -0.3759714505155979,
+        0.926382632094656
+       ]
+      ],
+      "t_over_d": [
+       0.009713253759155476,
+       -0.572153014997175,
+       1.3419396514741988
+      ],
+      "n": [
+       0.0451451718142801,
+       -0.5121902381932919,
+       0.8576847167586462
+      ],
+      "rotation_deg": 22.146792649932472,
+      "visible": 1.0
+     },
+     {
+      "R": [
+       [
+        0.9995883991853647,
+        0.01323226413842741,
+        -0.025454653794780187
+       ],
+       [
+        -0.008606977590409707,
+        0.9847247410900806,
+        0.1739054462109623
+       ],
+       [
+        0.027366990166976888,
+        -0.1736147789528495,
+        0.9844333173853658
+       ]
+      ],
+      "t_over_d": [
+       0.06235930552162572,
+       -0.37180091403597343,
+       1.4093015452359785
+      ],
+      "n": [
+       0.008338511691773298,
+       -0.6312950300096134,
+       0.7754979395897379
+      ],
+      "rotation_deg": 10.142369665765502,
+      "visible": 1.0
+     }
+    ],
+    "chosen": 1,
+    "opencv_check": {
+     "rotation_diff_deg": 0.0,
+     "normal_diff_deg": 1.2074182697257333e-06,
+     "t_over_d_diff": 7.489185189686344e-16
+    }
+   }
+  },
+  "normal_agreement_deg": 3.3442591801875334,
+  "normal_agreement_runner_up_deg": 6.602789190890316,
+  "pose_combinations": [
+   {
+    "choice": {
+     "B": 0,
+     "C": 0,
+     "D": 0
+    },
+    "normal_spread_deg": 31.62146043944747,
+    "median_reprojection_px": 21.055254279376992
+   },
+   {
+    "choice": {
+     "B": 0,
+     "C": 0,
+     "D": 1
+    },
+    "normal_spread_deg": 29.81979310378018,
+    "median_reprojection_px": 1.2909004730777527
+   },
+   {
+    "choice": {
+     "B": 0,
+     "C": 1,
+     "D": 0
+    },
+    "normal_spread_deg": 49.56948651480038,
+    "median_reprojection_px": 45.67239879453416
+   },
+   {
+    "choice": {
+     "B": 0,
+     "C": 1,
+     "D": 1
+    },
+    "normal_spread_deg": 48.97883779924337,
+    "median_reprojection_px": 21.797518389608825
+   },
+   {
+    "choice": {
+     "B": 1,
+     "C": 0,
+     "D": 0
+    },
+    "normal_spread_deg": 6.602789190890316,
+    "median_reprojection_px": 13.529049625679967
+   },
+   {
+    "choice": {
+     "B": 1,
+     "C": 0,
+     "D": 1
+    },
+    "normal_spread_deg": 3.3442591801875334,
+    "median_reprojection_px": 1.0750191203415485
+   },
+   {
+    "choice": {
+     "B": 1,
+     "C": 1,
+     "D": 0
+    },
+    "normal_spread_deg": 24.53121115429863,
+    "median_reprojection_px": 37.7827169866992
+   },
+   {
+    "choice": {
+     "B": 1,
+     "C": 1,
+     "D": 1
+    },
+    "normal_spread_deg": 22.483699763706127,
+    "median_reprojection_px": 18.78603609167424
+   }
+  ],
+  "selection_criteria_agree": true,
+  "tracks": {
+   "chained": 1251,
+   "triangulated": 1249,
+   "observations": 2932,
+   "by_length": {
+    "2": 862,
+    "3": 340,
+    "4": 47
+   }
+  },
+  "ba": {
+   "rms_before_px": 2.0933345459003885,
+   "rms_after_px": 0.3797951628524625,
+   "median_after_px": 0.20118178696708494,
+   "inlier_fraction": 1.0,
+   "evaluations": 118,
+   "status": "`ftol` termination condition is satisfied."
+  },
+  "plane": {
+   "points": 1249,
+   "rms_mm": 1.4069457372404126,
+   "p95_abs_mm": 2.7361963504904905,
+   "max_abs_mm": 4.6729280661468975,
+   "bulge": {
+    "c0_mm": 1.5665122247445165,
+    "c_across_mm": -3.6651986736600124,
+    "c_up_mm": -1.0742403105553633,
+    "rms_after_mm": 0.802199181591236,
+    "centre_minus_side_edges_mm": 3.6651986736600124,
+    "centre_minus_top_bottom_mm": 1.0742403105553633
+   },
+   "normal_change_from_init_deg": 1.0165064761440874
+  },
+  "scale": {
+   "cm_per_unit": 23.65194102936154,
+   "ref_distance_to_plane_cm": 23.65194102936154,
+   "width_used_cm": 19.5
+  },
+  "boundary": {
+   "corners_cm": [
+    [
+     -3.920469577550824e-16,
+     3.6236453660264065e-16,
+     -0.5378505833989913
+    ],
+    [
+     19.518623717009632,
+     0.032648447402117475,
+     -0.45081067627923316
+    ],
+    [
+     19.26156462542313,
+     28.678674528595394,
+     -0.20567591446484965
+    ],
+    [
+     -0.2197569948575029,
+     28.71132297599751,
+     -0.5173650048355255
+    ]
+   ],
+   "width_bottom_cm": 19.518651022223043,
+   "width_top_cm": 19.481348977776957,
+   "height_left_cm": 28.71216397572345,
+   "height_right_cm": 28.647179435696156,
+   "diag_1_cm": 34.54669657921663,
+   "diag_2_cm": 34.814796363668634,
+   "corner_angles_deg": [
+    90.34269686766075,
+    89.58169968958138,
+    90.6101588569869,
+    89.46544458577098
+   ],
+   "corner_z_mm": [
+    -5.378505833989912,
+    -4.508106762792331,
+    -2.0567591446484963,
+    -5.173650048355255
+   ],
+   "height_mean_cm": 28.6796717057098,
+   "height_error_cm": 0.17967170570980073,
+   "height_error_pct": 0.6304270375782481,
+   "corner_reprojection_rms_px": 2.7251971664011503
+  },
+  "cameras": [
+   {
+    "id": "A",
+    "file": "images/A_IMG_0491.jpg",
+    "original_name": "IMG_0491.JPG",
+    "position_cm": [
+     9.866995124300832,
+     39.11096954795067,
+     23.759869687403935
+    ],
+    "measured_cm": [
+     10.0,
+     40.0,
+     24.0
+    ],
+    "error_cm": [
+     -0.13300487569916797,
+     -0.8890304520493331,
+     -0.2401303125960652
+    ],
+    "error_norm_cm": 0.930445059451807,
+    "R_world_to_camera": [
+     [
+      0.999729250346454,
+      -0.014043065054324719,
+      -0.018553121721078793
+     ],
+     [
+      0.0008989265648114957,
+      -0.7734425922748397,
+      0.6338657179452182
+     ],
+     [
+      -0.023251192071552768,
+      -0.6337107769156651,
+      -0.7732205592767148
+     ]
+    ],
+    "t_world_to_camera_cm": [
+     -8.874265994702426,
+     15.180653111826057,
+     43.38608202499727
+    ],
+    "rvec": [
+     -2.454901744699564,
+     0.00909870224547326,
+     0.02893799423058055
+    ],
+    "R_ref_to_camera": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t_ref_to_camera_d": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "yaw_deg": -1.7223983955729159,
+    "pitch_down_deg": 39.32443065466107,
+    "roll_deg": -0.804634807211742,
+    "axis_to_normal_deg": 39.356020271370156,
+    "view_angle_deg": 45.665538178969584,
+    "distance_to_centre_cm": 34.61107038472888,
+    "observations": 779,
+    "ba_rms_px": 0.3089552555669163,
+    "ba_inlier_fraction": 1.0,
+    "pnp_position_cm": [
+     10.51293155949631,
+     38.89018919976304,
+     24.223276918628
+    ],
+    "pnp_rms_px": 6.220221961376932,
+    "pnp_vs_sfm_cm": 0.8250600598802759,
+    "pnp_error_norm_cm": 1.2428319996853663,
+    "pnp_angles": {
+     "yaw_deg": -2.8381282928770712,
+     "pitch_down_deg": 39.09766448431218,
+     "roll_deg": -1.1330870274870997,
+     "axis_to_normal_deg": 39.18406924541917,
+     "view_angle_deg": 44.8822042393439,
+     "distance_to_centre_cm": 34.79061158100353
+    },
+    "corners_marked_px": [
+     [
+      888.0,
+      1585.0
+     ],
+     [
+      1713.0,
+      1589.0
+     ],
+     [
+      1984.0,
+      450.0
+     ],
+     [
+      586.0,
+      445.0
+     ]
+    ],
+    "corners_undistorted_marked_px": [
+     [
+      894.0676873451885,
+      1576.6624806866866
+     ],
+     [
+      1708.1712716250229,
+      1581.7890210470048
+     ],
+     [
+      1975.0408707030892,
+      457.9255727305637
+     ],
+     [
+      598.9802566260782,
+      454.9450687864939
+     ]
+    ],
+    "corners_refined_px": [
+     [
+      898.5653214003793,
+      1577.4630487098284
+     ],
+     [
+      1706.2620802792894,
+      1587.2287531551026
+     ],
+     [
+      1982.2864778546416,
+      460.7891049543937
+     ],
+     [
+      598.9717198429028,
+      451.7754304221952
+     ]
+    ],
+    "corner_refine_shift_px": [
+     4.568328058938989,
+     5.765040936757851,
+     7.790933178479913,
+     3.1696498603317482
+    ],
+    "corner_refine_accepted": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "edge_fit": [
+     {
+      "samples": 207,
+      "inlier_fraction": 0.782608695652174,
+      "rms_px": 1.3452856150177877,
+      "median_gradient": 25.291461944580078
+     },
+     {
+      "samples": 293,
+      "inlier_fraction": 0.9556313993174061,
+      "rms_px": 0.4226286621905194,
+      "median_gradient": 27.23615264892578
+     },
+     {
+      "samples": 349,
+      "inlier_fraction": 0.994269340974212,
+      "rms_px": 3.2615164958307683,
+      "median_gradient": 38.95217514038086
+     },
+     {
+      "samples": 294,
+      "inlier_fraction": 0.9455782312925171,
+      "rms_px": 0.5093264510748341,
+      "median_gradient": 37.41448211669922
+     }
+    ],
+    "corner_reprojection_px": [
+     3.9565642941183556,
+     3.7196884789196476,
+     5.746168784620179,
+     1.0661259154427254
+    ]
+   },
+   {
+    "id": "B",
+    "file": "images/B_IMG_0489.jpg",
+    "original_name": "IMG_0489.JPG",
+    "position_cm": [
+     -25.26246198608485,
+     39.08192054486421,
+     36.287332996778694
+    ],
+    "measured_cm": [
+     -24.0,
+     40.0,
+     36.0
+    ],
+    "error_cm": [
+     -1.2624619860848512,
+     -0.9180794551357891,
+     0.2873329967786944
+    ],
+    "error_norm_cm": 1.5872115181315816,
+    "R_world_to_camera": [
+     [
+      0.7653855854289937,
+      -0.006224581971925483,
+      0.6435418869015376
+     ],
+     [
+      -0.2754825503905724,
+      -0.9068804001955012,
+      0.3188687883308014
+     ],
+     [
+      0.5816306990245808,
+      -0.4213421345184012,
+      -0.6958279497344548
+     ]
+    ],
+    "t_world_to_camera_cm": [
+     -3.773625872722351,
+     16.91236238262456,
+     56.41002376798002
+    ],
+    "rvec": [
+     -2.5627760503691275,
+     0.2143504028963001,
+     -0.9322314107149878
+    ],
+    "R_ref_to_camera": [
+     [
+      0.7533260587961804,
+      0.41342152241992286,
+      -0.5114513602862026
+     ],
+     [
+      -0.26858859457201295,
+      0.9032922824733898,
+      0.33454927781994215
+     ],
+     [
+      0.6002999383678501,
+      -0.11465468688199,
+      0.7915139207692738
+     ]
+    ],
+    "t_ref_to_camera_d": [
+     0.7959368695685318,
+     -0.5791707936132243,
+     1.2319111653570674
+    ],
+    "yaw_deg": 39.891674566314144,
+    "pitch_down_deg": 24.919351084455315,
+    "roll_deg": -0.3566445793072119,
+    "axis_to_normal_deg": 45.90676912768125,
+    "view_angle_deg": 49.358414530239635,
+    "distance_to_centre_cm": 56.370093817254066,
+    "observations": 187,
+    "ba_rms_px": 0.5265401330051229,
+    "ba_inlier_fraction": 1.0,
+    "pnp_position_cm": [
+     -24.73898716624728,
+     38.787563569576726,
+     37.117343958726416
+    ],
+    "pnp_rms_px": 2.4106857622125073,
+    "pnp_vs_sfm_cm": 1.0244950526272714,
+    "pnp_error_norm_cm": 1.806809799563345,
+    "pnp_angles": {
+     "yaw_deg": 39.25275562661261,
+     "pitch_down_deg": 24.77458370819982,
+     "roll_deg": -0.39485161594784546,
+     "axis_to_normal_deg": 45.324347245896575,
+     "view_angle_deg": 48.324576742943584,
+     "distance_to_centre_cm": 56.46669172748736
+    },
+    "corners_marked_px": [
+     [
+      1130.0,
+      1501.0
+     ],
+     [
+      1554.0,
+      1281.0
+     ],
+     [
+      1611.0,
+      498.0
+     ],
+     [
+      1087.0,
+      591.0
+     ]
+    ],
+    "corners_undistorted_marked_px": [
+     [
+      1131.8290102369078,
+      1495.622712455321
+     ],
+     [
+      1552.348749651399,
+      1279.1215171687627
+     ],
+     [
+      1607.278940888042,
+      503.96592035342616
+     ],
+     [
+      1088.7836625242614,
+      594.4615440556577
+     ]
+    ],
+    "corners_refined_px": [
+     [
+      1132.7018904452937,
+      1494.6151499974264
+     ],
+     [
+      1550.7684734034,
+      1266.729347099902
+     ],
+     [
+      1608.8851416558184,
+      502.56629989026465
+     ],
+     [
+      1084.1717688128533,
+      594.1793348912998
+     ]
+    ],
+    "corner_refine_shift_px": [
+     1.3330798793584782,
+     12.492523845706888,
+     2.1304502686770843,
+     4.620520059232876
+    ],
+    "corner_refine_accepted": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "edge_fit": [
+     {
+      "samples": 120,
+      "inlier_fraction": 1.0,
+      "rms_px": 2.440138060991564,
+      "median_gradient": 28.73942756652832
+     },
+     {
+      "samples": 197,
+      "inlier_fraction": 0.9137055837563451,
+      "rms_px": 0.315118258838939,
+      "median_gradient": 52.009979248046875
+     },
+     {
+      "samples": 134,
+      "inlier_fraction": 0.9701492537313433,
+      "rms_px": 1.3364272925673168,
+      "median_gradient": 23.87990379333496
+     },
+     {
+      "samples": 229,
+      "inlier_fraction": 0.6157205240174672,
+      "rms_px": 0.22634418019282496,
+      "median_gradient": 19.299962997436523
+     }
+    ],
+    "corner_reprojection_px": [
+     1.1162900512555471,
+     0.9110851679601427,
+     1.6408461067285787,
+     1.3201912581509991
+    ]
+   },
+   {
+    "id": "C",
+    "file": "images/C_IMG_0490.jpg",
+    "original_name": "IMG_0490.JPG",
+    "position_cm": [
+     30.79956315178076,
+     39.55083769793974,
+     42.77299503688664
+    ],
+    "measured_cm": [
+     25.0,
+     40.0,
+     44.5
+    ],
+    "error_cm": [
+     5.7995631517807595,
+     -0.44916230206025887,
+     -1.7270049631133588
+    ],
+    "error_norm_cm": 6.067884777062219,
+    "R_world_to_camera": [
+     [
+      0.9095638886709344,
+      -0.009091182645471416,
+      -0.41546465893492635
+     ],
+     [
+      0.17686064926355577,
+      -0.8962301774291992,
+      0.4068068089490384
+     ],
+     [
+      -0.3760503199943879,
+      -0.44349613241079416,
+      -0.8135707328614922
+     ]
+    ],
+    "t_world_to_camera_cm": [
+     -9.88393874578095,
+     12.599077931291248,
+     63.92168605039868
+    ],
+    "rvec": [
+     -2.626021979975418,
+     -0.121724758729553,
+     0.5742819106668882
+    ],
+    "R_ref_to_camera": [
+     [
+      0.917153459020536,
+      -0.2554996653025754,
+      0.305858551681881
+     ],
+     [
+      0.1818510467459338,
+      0.9512024664611578,
+      0.24928711277484453
+     ],
+     [
+      -0.35462618262626083,
+      -0.17301383999114575,
+      0.9188615139222254
+     ]
+    ],
+    "t_ref_to_camera_d": [
+     -0.47083778032499213,
+     -0.4668789466304829,
+     0.9950684818501069
+    ],
+    "yaw_deg": -24.807420148093303,
+    "pitch_down_deg": 26.327161831040403,
+    "roll_deg": -0.5208935718105139,
+    "axis_to_normal_deg": 35.55371664460371,
+    "view_angle_deg": 37.2927661185958,
+    "distance_to_centre_cm": 54.30321346451873,
+    "observations": 851,
+    "ba_rms_px": 0.39841204194365265,
+    "ba_inlier_fraction": 1.0,
+    "pnp_position_cm": [
+     31.96357528881665,
+     39.39935327350223,
+     42.25747646067026
+    ],
+    "pnp_rms_px": 3.7778969506638544,
+    "pnp_vs_sfm_cm": 1.2820418044815023,
+    "pnp_error_norm_cm": 7.340372546234854,
+    "pnp_angles": {
+     "yaw_deg": -26.431017918707937,
+     "pitch_down_deg": 26.484076929447717,
+     "roll_deg": -1.0946255727395462,
+     "axis_to_normal_deg": 36.72654255904373,
+     "view_angle_deg": 38.16577004151015,
+     "distance_to_centre_cm": 54.2915024814034
+    },
+    "corners_marked_px": [
+     [
+      990.0,
+      1317.0
+     ],
+     [
+      1520.0,
+      1470.0
+     ],
+     [
+      1568.0,
+      557.0
+     ],
+     [
+      905.0,
+      495.0
+     ]
+    ],
+    "corners_undistorted_marked_px": [
+     [
+      992.583429399311,
+      1314.2304991008018
+     ],
+     [
+      1517.8705632779884,
+      1465.2823818380139
+     ],
+     [
+      1565.2464289082604,
+      561.4333654604006
+     ],
+     [
+      910.5176947419927,
+      501.9764010819161
+     ]
+    ],
+    "corners_refined_px": [
+     [
+      995.8559347799344,
+      1311.394430428172
+     ],
+     [
+      1520.0274673957642,
+      1464.6261399117848
+     ],
+     [
+      1568.4571934209116,
+      571.3323290148041
+     ],
+     [
+      912.1630872699563,
+      501.1878108392395
+     ]
+    ],
+    "corner_refine_shift_px": [
+     4.330424572958377,
+     2.254526300360976,
+     10.40665595698777,
+     1.8246071198817753
+    ],
+    "corner_refine_accepted": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "edge_fit": [
+     {
+      "samples": 139,
+      "inlier_fraction": 0.9784172661870504,
+      "rms_px": 2.8210475835259343,
+      "median_gradient": 31.811553955078125
+     },
+     {
+      "samples": 230,
+      "inlier_fraction": 0.8869565217391304,
+      "rms_px": 1.0980839978193466,
+      "median_gradient": 35.90480041503906
+     },
+     {
+      "samples": 167,
+      "inlier_fraction": 0.7784431137724551,
+      "rms_px": 1.5266493944274897,
+      "median_gradient": 38.024845123291016
+     },
+     {
+      "samples": 207,
+      "inlier_fraction": 0.9516908212560387,
+      "rms_px": 0.2537958997364927,
+      "median_gradient": 56.14896774291992
+     }
+    ],
+    "corner_reprojection_px": [
+     1.5506911215113408,
+     1.7716363639183363,
+     1.8171094453898267,
+     1.697761927658035
+    ]
+   },
+   {
+    "id": "D",
+    "file": "images/D_IMG_0487.jpg",
+    "original_name": "IMG_0487.JPG",
+    "position_cm": [
+     8.2810105018459,
+     47.728858808333285,
+     57.43597865129758
+    ],
+    "measured_cm": [
+     10.0,
+     50.0,
+     59.0
+    ],
+    "error_cm": [
+     -1.7189894981540998,
+     -2.2711411916667146,
+     -1.5640213487024184
+    ],
+    "error_norm_cm": 3.249487649837482,
+    "R_world_to_camera": [
+     [
+      0.9999508533179455,
+      -0.007495219426591488,
+      0.006489424817334929
+     ],
+     [
+      -0.00970858378206581,
+      -0.8729069001525545,
+      0.487790208047481
+     ],
+     [
+      0.0020085690576143057,
+      -0.48782923790175337,
+      -0.8729367676404375
+     ]
+    ],
+    "t_world_to_camera_cm": [
+     -8.295591713174064,
+     13.72653909873136,
+     73.40487738705872
+    ],
+    "rvec": [
+     -2.631971852516357,
+     0.012088203329420049,
+     -0.005971091194582999
+    ],
+    "R_ref_to_camera": [
+     [
+      0.9996649737363149,
+      0.010809428249416607,
+      -0.023518004713273866
+     ],
+     [
+      -0.006497697905414402,
+      0.9843281387953821,
+      0.17622682854080143
+     ],
+     [
+      0.025054345066331925,
+      -0.17601497503490934,
+      0.9840685994160963
+     ]
+    ],
+    "t_ref_to_camera_d": [
+     0.060543067841002086,
+     -0.3771216430440125,
+     1.4207864620406703
+    ],
+    "yaw_deg": 0.13183351994674647,
+    "pitch_down_deg": 29.198003267922402,
+    "roll_deg": -0.42944846068059117,
+    "axis_to_normal_deg": 29.1982746699858,
+    "view_angle_deg": 29.994889864053132,
+    "distance_to_centre_cm": 66.81204123327525,
+    "observations": 1115,
+    "ba_rms_px": 0.3807480635161294,
+    "ba_inlier_fraction": 1.0,
+    "pnp_position_cm": [
+     9.143290855579902,
+     47.19951549248792,
+     58.11404345748206
+    ],
+    "pnp_rms_px": 0.8553232458469727,
+    "pnp_vs_sfm_cm": 1.217991640304563,
+    "pnp_error_norm_cm": 3.0596704120180234,
+    "pnp_angles": {
+     "yaw_deg": -0.5951656450447836,
+     "pitch_down_deg": 28.842782670864853,
+     "roll_deg": -0.8943528028095267,
+     "axis_to_normal_deg": 28.84839500929549,
+     "view_angle_deg": 29.296568990525483,
+     "distance_to_centre_cm": 67.12769702320193
+    },
+    "corners_marked_px": [
+     [
+      1059.0,
+      1295.0
+     ],
+     [
+      1547.0,
+      1292.0
+     ],
+     [
+      1586.0,
+      614.0
+     ],
+     [
+      1000.0,
+      615.0
+     ]
+    ],
+    "corners_undistorted_marked_px": [
+     [
+      1060.5719674062732,
+      1292.9545037873577
+     ],
+     [
+      1545.370567361926,
+      1290.0201614730577
+     ],
+     [
+      1583.3578225027363,
+      617.4516023581007
+     ],
+     [
+      1002.802590871357,
+      618.5762078897804
+     ]
+    ],
+    "corners_refined_px": [
+     [
+      1062.5337104642813,
+      1292.5224198250037
+     ],
+     [
+      1536.7893289755693,
+      1287.6352925109009
+     ],
+     [
+      1587.94136268137,
+      613.235186331786
+     ],
+     [
+      1001.2879681044838,
+      622.3655220071662
+     ]
+    ],
+    "corner_refine_shift_px": [
+     2.0087638925882976,
+     8.906472489720127,
+     6.227921376840937,
+     4.080806734721654
+    ],
+    "corner_refine_accepted": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "edge_fit": [
+     {
+      "samples": 123,
+      "inlier_fraction": 0.991869918699187,
+      "rms_px": 2.3073004069766285,
+      "median_gradient": 33.36643600463867
+     },
+     {
+      "samples": 171,
+      "inlier_fraction": 0.8947368421052632,
+      "rms_px": 0.22402234727089826,
+      "median_gradient": 30.585315704345703
+     },
+     {
+      "samples": 148,
+      "inlier_fraction": 1.0,
+      "rms_px": 3.8668095758792584,
+      "median_gradient": 43.094078063964844
+     },
+     {
+      "samples": 172,
+      "inlier_fraction": 0.7034883720930233,
+      "rms_px": 0.24631886522757618,
+      "median_gradient": 56.283592224121094
+     }
+    ],
+    "corner_reprojection_px": [
+     0.9665851622342689,
+     1.8096839044044868,
+     5.128560908779338,
+     2.5359749681502444
+    ]
+   }
+  ],
+  "camera_error": {
+   "rms_cm": 3.562420668102575,
+   "max_cm": 6.067884777062219,
+   "median_cm": 2.418349583984532
+  },
+  "pnp": {
+   "rms_vs_sfm_cm": 1.1019810614930488,
+   "rms_vs_tape_cm": 4.124677113997438
+  },
+  "essential_check": [
+   {
+    "seed": 0,
+    "inliers": 748,
+    "rotation_diff_deg": 7.72296923038137
+   },
+   {
+    "seed": 1,
+    "inliers": 748,
+    "rotation_diff_deg": 7.72296923038137
+   },
+   {
+    "seed": 2,
+    "inliers": 748,
+    "rotation_diff_deg": 7.72296923038137
+   },
+   {
+    "seed": 3,
+    "inliers": 748,
+    "rotation_diff_deg": 7.72296923038137
+   },
+   {
+    "seed": 4,
+    "inliers": 748,
+    "rotation_diff_deg": 7.72296923038137
+   }
+  ],
+  "rectified": {
+   "ppcm": 20,
+   "margin_cm": 1.0,
+   "reference": "A",
+   "vs_reference": {
+    "B": {
+     "shift_mm": [
+      1.7726615585479237,
+      -0.5772225094522696
+     ],
+     "shift_norm_mm": 1.8642732703581655,
+     "response": 0.8424335708220799,
+     "ncc": 0.7704764604568481
+    },
+    "C": {
+     "shift_mm": [
+      -0.7911172289431505,
+      -0.5835552305196359
+     ],
+     "shift_norm_mm": 0.9830580740716769,
+     "response": 0.941812902275059,
+     "ncc": 0.8381963968276978
+    },
+    "D": {
+     "shift_mm": [
+      0.007771658718084495,
+      -0.6219137465456868
+     ],
+     "shift_norm_mm": 0.6219623033767586,
+     "response": 0.9378222386663159,
+     "ncc": 0.9043498039245605
+    }
+   },
+   "max_shift_mm": 1.8642732703581655
+  },
+  "leave_one_out": {
+   "A": {
+    "ref": "D",
+    "height_cm": 28.86470670964997,
+    "camera_shift_cm": {
+     "B": 0.5255055367104982,
+     "C": 0.5274062512686339,
+     "D": 0.9420818006203833
+    }
+   },
+   "B": {
+    "ref": "A",
+    "height_cm": 28.60806009370813,
+    "camera_shift_cm": {
+     "A": 0.21163600194706894,
+     "C": 0.3911915764692516,
+     "D": 0.48560700800830375
+    }
+   },
+   "C": {
+    "ref": "A",
+    "height_cm": 28.478588332178226,
+    "camera_shift_cm": {
+     "A": 0.533899334646037,
+     "B": 0.5932084610175252,
+     "D": 1.3620278660436291
+    }
+   },
+   "D": {
+    "ref": "A",
+    "height_cm": 28.675724977225535,
+    "camera_shift_cm": {
+     "A": 0.45631375146049075,
+     "B": 0.9597016318903754,
+     "C": 0.664133172326685
+    }
+   }
+  },
+  "leave_one_out_max_shift_cm": 1.3620278660436291,
+  "leave_one_out_median_shift_cm": 0.5306527929573355,
+  "leave_one_out_height_range_cm": [
+   28.478588332178226,
+   28.86470670964997
+  ]
+ },
+ "references": {
+  "_about": "Every source used in Module 6. 'url' opens the work (an open copy or the publisher's page); 'doi' is the permanent identifier where one exists. Each link was looked up on 1 December 2026. 'used_for' says where it is used. validate.py copies this file into output/validation/summary.json.",
+  "refs": [
+   {
+    "key": "lucas1981",
+    "cite": "B. D. Lucas and T. Kanade, \"An iterative image registration technique with an application to stereo vision,\" Proc. 7th Int. Joint Conf. on Artificial Intelligence (IJCAI '81), vol. 2, pp. 674-679, 1981.",
+    "url": "https://ijcai.org/proceedings/1981/127",
+    "doi": null,
+    "used_for": "The Lucas-Kanade method: least squares over a window, Newton-Raphson iteration (lk_track.py)."
+   },
+   {
+    "key": "horn1981",
+    "cite": "B. K. P. Horn and B. G. Schunck, \"Determining optical flow,\" Artificial Intelligence, vol. 17, pp. 185-203, 1981. Open copy: MIT AI Memo 572.",
+    "url": "https://dspace.mit.edu/handle/1721.1/6337",
+    "doi": "10.1016/0004-3702(81)90024-2",
+    "used_for": "Brightness constancy and the optical flow constraint equation (lk_track.py); the aperture problem (analyze_flow.py, the gray dots in flow_video.py)."
+   },
+   {
+    "key": "bouguet2000",
+    "cite": "J.-Y. Bouguet, \"Pyramidal implementation of the Lucas Kanade feature tracker: description of the algorithm,\" Intel Corporation, Microprocessor Research Labs, 2000 (distributed with OpenCV).",
+    "url": "https://robots.stanford.edu/cs223b04/algo_tracking.pdf",
+    "doi": null,
+    "used_for": "Pyramidal iterative tracking, the [1 4 6 4 1]/16 pyramid, the gradient of frame t held fixed (lk_track.py)."
+   },
+   {
+    "key": "shi1994",
+    "cite": "J. Shi and C. Tomasi, \"Good features to track,\" Proc. IEEE Conf. Computer Vision and Pattern Recognition (CVPR), pp. 593-600, 1994.",
+    "url": "https://users.cs.duke.edu/~tomasi/papers/shi/shiCvpr94.pdf",
+    "doi": "10.1109/CVPR.1994.323794",
+    "used_for": "The minimum eigenvalue of the structure tensor as the trackability test; goodFeaturesToTrack."
+   },
+   {
+    "key": "baker2004",
+    "cite": "S. Baker and I. Matthews, \"Lucas-Kanade 20 years on: a unifying framework,\" Int. J. Computer Vision, vol. 56, no. 3, pp. 221-255, 2004.",
+    "url": "https://ri.cmu.edu/publications/lucas-kanade-20-years-on-a-unifying-framework",
+    "doi": "10.1023/B:VISI.0000011205.11775.fd",
+    "used_for": "Lucas-Kanade as Gauss-Newton minimization of the sum of squared differences (lk_track.py)."
+   },
+   {
+    "key": "farneback2003",
+    "cite": "G. Farneb\u00e4ck, \"Two-frame motion estimation based on polynomial expansion,\" Proc. 13th Scandinavian Conf. on Image Analysis (SCIA), LNCS 2749, pp. 363-370, 2003.",
+    "url": "https://www.ida.liu.se/ext/WITAS-ev/Computer_Vision_Technologies/PaperInfo/farneback03.html",
+    "doi": "10.1007/3-540-45103-X_50",
+    "used_for": "The dense optical flow in the flow videos and the flow statistics (cv2.calcOpticalFlowFarneback)."
+   },
+   {
+    "key": "baker2011",
+    "cite": "S. Baker, D. Scharstein, J. P. Lewis, S. Roth, M. J. Black and R. Szeliski, \"A database and evaluation methodology for optical flow,\" Int. J. Computer Vision, vol. 92, pp. 1-31, 2011 (open access).",
+    "url": "https://link.springer.com/article/10.1007/s11263-010-0390-2",
+    "doi": "10.1007/s11263-010-0390-2",
+    "used_for": "The color wheel used to draw flow (hue = direction, saturation = speed; m6_common.py)."
+   },
+   {
+    "key": "zhang2000",
+    "cite": "Z. Zhang, \"A flexible new technique for camera calibration,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 22, no. 11, pp. 1330-1334, 2000. Open copy: Microsoft Research MSR-TR-98-71.",
+    "url": "https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/",
+    "doi": "10.1109/34.888718",
+    "used_for": "Calibrating video mode from the tilted checkerboard (calibrate_video.py); Part B: the photo-mode intrinsics in data/partB/photo_calibration.json were made with this method."
+   },
+   {
+    "key": "lh1980",
+    "cite": "H. C. Longuet-Higgins and K. Prazdny, \"The interpretation of a moving retinal image,\" Proc. Royal Society of London B, vol. 208, pp. 385-397, 1980.",
+    "url": "https://royalsocietypublishing.org/doi/10.1098/rspb.1980.0057",
+    "doi": "10.1098/rspb.1980.0057",
+    "used_for": "The motion field of a rigid scene: translation depends on depth, rotation does not (analyze_flow.py: focus of expansion, parallax)."
+   },
+   {
+    "key": "lee1976",
+    "cite": "D. N. Lee, \"A theory of visual control of braking based on information about time-to-collision,\" Perception, vol. 5, no. 4, pp. 437-459, 1976.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1005020/",
+    "doi": "10.1068/p050437",
+    "used_for": "Time to contact from the rate of expansion, tau (analyze_flow.py)."
+   },
+   {
+    "key": "lh1981",
+    "cite": "H. C. Longuet-Higgins, \"A computer algorithm for reconstructing a scene from two projections,\" Nature, vol. 293, pp. 133-135, 1981.",
+    "url": "https://www.nature.com/articles/293133a0",
+    "doi": "10.1038/293133a0",
+    "used_for": "The essential matrix: camera rotation and translation direction from point pairs (analyze_flow.py)."
+   },
+   {
+    "key": "nister2004",
+    "cite": "D. Nist\u00e9r, \"An efficient solution to the five-point relative pose problem,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 26, no. 6, pp. 756-770, 2004.",
+    "url": "https://ieeexplore.ieee.org/document/1288525",
+    "doi": "10.1109/TPAMI.2004.17",
+    "used_for": "The five-point algorithm inside cv2.findEssentialMat (focus of expansion, parallax); Part B: the essential-matrix comparison on the planar photos (it gets the A-D rotation wrong)."
+   },
+   {
+    "key": "fischler1981",
+    "cite": "M. A. Fischler and R. C. Bolles, \"Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography,\" Communications of the ACM, vol. 24, no. 6, pp. 381-395, 1981.",
+    "url": "https://www.sri.com/publication/artificial-intelligence-pubs/random-sample-consensus-a-paradigm-for-model-fitting-with-applications-to-image-analysis-and-automated-cartography/",
+    "doi": "10.1145/358669.358692",
+    "used_for": "Robust fitting of homographies and essential matrices (RANSAC); Part B: RANSAC for the homography of every pair of photos."
+   },
+   {
+    "key": "hartley1997",
+    "cite": "R. I. Hartley, \"Self-calibration of stationary cameras,\" Int. J. Computer Vision, vol. 22, no. 1, pp. 5-23, 1997.",
+    "url": "https://link.springer.com/article/10.1023/A:1007957826135",
+    "doi": "10.1023/A:1007957826135",
+    "used_for": "A rotating camera's frames are related by H = K R K^-1; the focal length from the pan alone (analyze_flow.py)."
+   },
+   {
+    "key": "hz2004",
+    "cite": "R. Hartley and A. Zisserman, Multiple View Geometry in Computer Vision, 2nd ed. Cambridge University Press, 2004.",
+    "url": "https://www.cambridge.org/core/books/multiple-view-geometry-in-computer-vision/0B6F289C78B2B23F596CAA76D3D43F7A",
+    "doi": "10.1017/CBO9780511811685",
+    "used_for": "Homographies, the essential matrix and its decomposition, triangulation; Part B: the plane-induced homography and its DLT, linear triangulation, why the fundamental/essential matrix degenerates for a plane (sec. 11.9)."
+   },
+   {
+    "key": "lewis1995",
+    "cite": "J. P. Lewis, \"Fast normalized cross-correlation,\" Vision Interface, 1995 (expanded version online).",
+    "url": "https://scribblethink.org/Work/nvisionInterface/nip.html",
+    "doi": null,
+    "used_for": "Normalized cross-correlation template matching, the independent reference for Video 2 (two_frame_validation.py)."
+   },
+   {
+    "key": "savitzky1964",
+    "cite": "A. Savitzky and M. J. E. Golay, \"Smoothing and differentiation of data by simplified least squares procedures,\" Analytical Chemistry, vol. 36, no. 8, pp. 1627-1639, 1964.",
+    "url": "https://doi.org/10.1021/ac60214a047",
+    "doi": "10.1021/ac60214a047",
+    "used_for": "Smoothing the head-top height and its time derivative (analyze_flow.py)."
+   },
+   {
+    "key": "opencv_flow",
+    "cite": "OpenCV documentation, \"Optical Flow\" tutorial (cv.calcOpticalFlowPyrLK, cv.calcOpticalFlowFarneback), OpenCV 4.x.",
+    "url": "https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html",
+    "doi": null,
+    "used_for": "The OpenCV Lucas-Kanade implementation used as a cross-check, and the Farneback dense flow."
+   },
+   {
+    "key": "opencv_calib",
+    "cite": "OpenCV documentation, \"Camera Calibration and 3D Reconstruction\" (findChessboardCorners, calibrateCamera, findEssentialMat, decomposeEssentialMat, findHomography).",
+    "url": "https://docs.opencv.org/4.5.5/d9/d0c/group__calib3d.html",
+    "doi": null,
+    "used_for": "Board detection, calibration, essential matrix and homography estimation; Part B: undistort, findHomography (RANSAC), decomposeHomographyMat (cross-check), solvePnP with IPPE, SIFT."
+   },
+   {
+    "key": "ma2004",
+    "cite": "Y. Ma, S. Soatto, J. Ko\u0161eck\u00e1 and S. S. Sastry, An Invitation to 3-D Vision: From Images to Geometric Models. Springer, 2004 (Interdisciplinary Applied Mathematics 26). Free draft at the first author's site.",
+    "url": "https://people.eecs.berkeley.edu/~yima/psfile/Book-MASKS.pdf",
+    "doi": "10.1007/978-0-387-21779-6",
+    "used_for": "Part B: decomposing the planar homography into R, t/d and n (sec. 5.3), implemented in partB/sfm.py decompose_homography()."
+   },
+   {
+    "key": "malis2007",
+    "cite": "E. Malis and M. Vargas, \"Deeper understanding of the homography decomposition for vision-based control,\" INRIA Research Report RR-6303, 2007.",
+    "url": "https://hal.archives-ouvertes.fr/inria-00174036v3",
+    "doi": null,
+    "used_for": "Part B: the algorithm inside OpenCV's decomposeHomographyMat, used to cross-check the own decomposition; the two physically possible solutions."
+   },
+   {
+    "key": "hartley1997b",
+    "cite": "R. I. Hartley, \"In defense of the eight-point algorithm,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 19, no. 6, pp. 580-593, 1997.",
+    "url": "https://doi.org/10.1109/34.601246",
+    "doi": "10.1109/34.601246",
+    "used_for": "Part B: normalizing the points (centroid 0, mean distance sqrt 2) before the homography DLT."
+   },
+   {
+    "key": "lowe2004",
+    "cite": "D. G. Lowe, \"Distinctive image features from scale-invariant keypoints,\" Int. J. Computer Vision, vol. 60, no. 2, pp. 91-110, 2004.",
+    "url": "https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf",
+    "doi": "10.1023/B:VISI.0000029664.99615.94",
+    "used_for": "Part B: SIFT features and the ratio test for matching the photos."
+   },
+   {
+    "key": "triggs2000",
+    "cite": "B. Triggs, P. F. McLauchlan, R. I. Hartley and A. W. Fitzgibbon, \"Bundle adjustment - a modern synthesis,\" in Vision Algorithms: Theory and Practice, LNCS 1883, pp. 298-372, Springer, 2000.",
+    "url": "https://hal.archives-ouvertes.fr/inria-00548290v1",
+    "doi": "10.1007/3-540-44480-7_21",
+    "used_for": "Part B: bundle adjustment: minimizing reprojection error over all cameras and points, robust costs, gauge freedom."
+   },
+   {
+    "key": "collins2014",
+    "cite": "T. Collins and A. Bartoli, \"Infinitesimal plane-based pose estimation,\" Int. J. Computer Vision, vol. 109, no. 3, pp. 252-286, 2014.",
+    "url": "https://link.springer.com/10.1007/s11263-014-0725-5",
+    "doi": "10.1007/s11263-014-0725-5",
+    "used_for": "Part B: the independent check, each camera's pose from its own photo of the known rectangle (cv2.solvePnP with SOLVEPNP_IPPE)."
+   },
+   {
+    "key": "scipy_ls",
+    "cite": "SciPy documentation, \"scipy.optimize.least_squares\" (trust-region reflective method, soft_l1 loss, jac_sparsity).",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html",
+    "doi": null,
+    "used_for": "Part B: the solver for the bundle adjustment, its robust soft-L1 loss rho(s) = 2(sqrt(1+s) - 1) and the sparse Jacobian."
+   },
+   {
+    "key": "opencv_phase",
+    "cite": "OpenCV documentation, \"Motion Analysis and Object Tracking\" (cv.phaseCorrelate, cv.createHanningWindow), OpenCV 4.x.",
+    "url": "https://docs.opencv.org/4.x/d7/df3/group__imgproc__motion.html",
+    "doi": null,
+    "used_for": "Part B: measuring how far apart the front-on (rectified) views of the panel are."
+   }
+  ]
+ },
+ "params": {
+  "window": 21,
+  "levels": 3,
+  "max_iter": 30,
+  "eps": 0.01,
+  "min_eig": 1.0
+ }
+}

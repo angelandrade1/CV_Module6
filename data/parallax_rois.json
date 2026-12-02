@@ -1,0 +1,13 @@
+{
+ "_about": "Image regions (x1, y1, x2, y2 in full-resolution pixels of frame 'time_s') used by analyze_flow.py to test that sideways-translation parallax is proportional to inverse depth. The identification of WHICH object is at which measured distance was made by looking at the video and is the one thing here that is not measured: edit 'depth_m' or the boxes if it is wrong. 'reference' marks the object whose measured depth sets the scale; 'far' marks the distant woods used as the zero-parallax reference (assumed depth range in 'far_depth_m').",
+ "video": "v2",
+ "time_s": 34.0,
+ "frame_gaps": [2, 3, 4, 5, 6],
+ "far_depth_m": [30.0, 1e9],
+ "objects": [
+  {"name": "Thin bare tree on the fence line (right)", "box": [1690, 380, 1770, 1000], "depth_m": 1.83, "role": "reference",
+   "note": "Stands where the wire fence runs; the fence wires themselves are horizontal and give no usable points (aperture problem)."},
+  {"name": "Multi-stem bare tree (left)", "box": [0, 0, 800, 850], "depth_m": 3.81, "role": "test"},
+  {"name": "Distant woods (upper right)", "box": [1350, 0, 1920, 400], "depth_m": null, "role": "far"}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "n_compared": 227,
+ "corr_inverse_tau": 0.6754075632468662,
+ "median_ratio_tau": 1.368779212790366,
+ "sign_agreement": 0.973568281938326,
+ "approach_speed_head_m_s": 0.687266164780789,
+ "approach_speed_flow_m_s": 0.46609485362262243,
+ "retreat_speed_head_m_s": 0.6305121865580068,
+ "retreat_speed_flow_m_s": 0.592728311175944,
+ "Z_range_m": [
+  1.3689221594552845,
+  4.083688377379629
+ ],
+ "Z_end_m": NaN,
+ "Z_end_stated_m": 1.5,
+ "head_above_camera_m": 0.24203601169727018,
+ "fps": 30.000300003000177,
+ "head_lost_s": [
+  17.033333,
+  23.401667
+ ]
+}

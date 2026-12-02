@@ -1,0 +1,41 @@
+{
+  "_about": "Part B inputs: the four photographs, where the camera was when each was taken (measured with a tape), the object's size, and the front panel's four corners marked by eye. sfm.py reads this file.",
+  "object": {
+    "name": "Trix cereal box, standing upright against the wall on a desk",
+    "plane": "the front panel (the rabbit side)",
+    "width_cm": 19.5,
+    "height_cm": 28.5,
+    "depth_cm": 5.0,
+    "note": "Measured with a ruler. Only the width is used by the reconstruction (to set its scale); the height is the check."
+  },
+  "frame": {
+    "origin": "bottom-left corner of the front panel, where it meets the desk",
+    "x": "right, along the bottom edge of the panel",
+    "y": "up, along the left edge of the panel",
+    "z": "out of the panel, towards the camera ('back')"
+  },
+  "camera": {
+    "device": "iPhone, Photo mode, 1x main camera, 2576 x 1932 (4:3), the same settings as the Module 2 calibration",
+    "calibration_file": "photo_calibration.json"
+  },
+  "reference_view": "A",
+  "views": [
+    {"id": "A", "file": "images/A_IMG_0491.jpg", "original_name": "IMG_0491.JPG",
+     "measured_cm": {"right": 10.0, "up": 40.0, "back": 24.0},
+     "corners_px": {"BL": [888, 1585], "BR": [1713, 1589], "TR": [1984, 450], "TL": [586, 445]}},
+    {"id": "B", "file": "images/B_IMG_0489.jpg", "original_name": "IMG_0489.JPG",
+     "measured_cm": {"right": -24.0, "up": 40.0, "back": 36.0},
+     "corners_px": {"BL": [1130, 1501], "BR": [1554, 1281], "TR": [1611, 498], "TL": [1087, 591]}},
+    {"id": "C", "file": "images/C_IMG_0490.jpg", "original_name": "IMG_0490.JPG",
+     "measured_cm": {"right": 25.0, "up": 40.0, "back": 44.5},
+     "corners_px": {"BL": [990, 1317], "BR": [1520, 1470], "TR": [1568, 557], "TL": [905, 495]}},
+    {"id": "D", "file": "images/D_IMG_0487.jpg", "original_name": "IMG_0487.JPG",
+     "measured_cm": {"right": 10.0, "up": 50.0, "back": 59.0},
+     "corners_px": {"BL": [1059, 1295], "BR": [1547, 1292], "TR": [1586, 614], "TL": [1000, 615]}}
+  ],
+  "measurement_notes": [
+    "Positions are of the phone camera, measured from the panel's bottom-left corner: 'right' along the desk edge (negative = left), 'up' above the desk, 'back' straight out from the panel's front face. Tape measure, roughly +/- 2 cm.",
+    "Corners were marked by eye on 2.5x-4x zooms of the original photos (about +/- 3 px) and are refined by sfm.py, which fits straight lines to the panel's edges. They are only used for the boundary and to mask the features to the box.",
+    "No tilt angles were measured: the reconstruction recovers each camera's full orientation."
+  ]
+}

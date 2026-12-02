@@ -1,0 +1,173 @@
+{
+ "frame": 1020,
+ "time_s": 34.0,
+ "objects": [
+  {
+   "name": "Thin bare tree on the fence line (right)",
+   "box": [
+    1690,
+    380,
+    1770,
+    1000
+   ],
+   "depth_m": 1.83,
+   "role": "reference",
+   "note": "Stands where the wire fence runs; the fence wires themselves are horizontal and give no usable points (aperture problem)."
+  },
+  {
+   "name": "Multi-stem bare tree (left)",
+   "box": [
+    0,
+    0,
+    800,
+    850
+   ],
+   "depth_m": 3.81,
+   "role": "test"
+  },
+  {
+   "name": "Distant woods (upper right)",
+   "box": [
+    1350,
+    0,
+    1920,
+    400
+   ],
+   "depth_m": null,
+   "role": "far"
+  }
+ ],
+ "per_gap": [
+  {
+   "gap": 2,
+   "t": [
+    0.9999351935086397,
+    -0.009486719976065006,
+    0.006293721231126415
+   ],
+   "rot_deg": 0.08054339876722917,
+   "n": 3944,
+   "median_parallax": {
+    "Thin bare tree on the fence line (right)": 8.34241036306658,
+    "Multi-stem bare tree (left)": 3.7784659146049036,
+    "Distant woods (upper right)": -0.5068777251713789
+   },
+   "n_per_object": {
+    "Thin bare tree on the fence line (right)": 34,
+    "Multi-stem bare tree (left)": 1544,
+    "Distant woods (upper right)": 686
+   }
+  },
+  {
+   "gap": 3,
+   "t": [
+    0.999118160719756,
+    0.011973949368429338,
+    0.040243328099127416
+   ],
+   "rot_deg": 0.11830370438502434,
+   "n": 3906,
+   "median_parallax": {
+    "Thin bare tree on the fence line (right)": 15.799276888789947,
+    "Multi-stem bare tree (left)": 7.970403334819023,
+    "Distant woods (upper right)": 1.4340546606568763
+   },
+   "n_per_object": {
+    "Thin bare tree on the fence line (right)": 34,
+    "Multi-stem bare tree (left)": 1540,
+    "Distant woods (upper right)": 669
+   }
+  },
+  {
+   "gap": 4,
+   "t": [
+    0.9952968711941225,
+    0.08293499492272001,
+    -0.0500592130217707
+   ],
+   "rot_deg": 0.15265514660350793,
+   "n": 3885,
+   "median_parallax": {
+    "Thin bare tree on the fence line (right)": 21.915450324747226,
+    "Multi-stem bare tree (left)": 11.002711108923874,
+    "Distant woods (upper right)": 1.95100348636424
+   },
+   "n_per_object": {
+    "Thin bare tree on the fence line (right)": 34,
+    "Multi-stem bare tree (left)": 1537,
+    "Distant woods (upper right)": 661
+   }
+  },
+  {
+   "gap": 5,
+   "t": [
+    0.9918518130225865,
+    -0.02467831524160841,
+    -0.12498384599876901
+   ],
+   "rot_deg": 0.17098979984115137,
+   "n": 3870,
+   "median_parallax": {
+    "Thin bare tree on the fence line (right)": 24.63434137609285,
+    "Multi-stem bare tree (left)": 11.313073646695553,
+    "Distant woods (upper right)": 0.09551520429843013
+   },
+   "n_per_object": {
+    "Thin bare tree on the fence line (right)": 34,
+    "Multi-stem bare tree (left)": 1530,
+    "Distant woods (upper right)": 660
+   }
+  },
+  {
+   "gap": 6,
+   "t": [
+    0.977152232648053,
+    -0.05811773088335453,
+    -0.2044403179118427
+   ],
+   "rot_deg": 0.22265374211396344,
+   "n": 3849,
+   "median_parallax": {
+    "Thin bare tree on the fence line (right)": 28.10602114021443,
+    "Multi-stem bare tree (left)": 12.579200508545682,
+    "Distant woods (upper right)": -0.9784853068527024
+   },
+   "n_per_object": {
+    "Thin bare tree on the fence line (right)": 34,
+    "Multi-stem bare tree (left)": 1528,
+    "Distant woods (upper right)": 654
+   }
+  }
+ ],
+ "predictions": [
+  {
+   "object": "Multi-stem bare tree (left)",
+   "far_depth_assumed_m": 30.0,
+   "predicted_depth_m": 3.7327905588592305,
+   "per_gap": [
+    3.5484453795711812,
+    3.7480316718959563,
+    3.759750054855714,
+    3.7327905588592305,
+    3.669445048049479
+   ],
+   "measured_depth_m": 3.81
+  },
+  {
+   "object": "Multi-stem bare tree (left)",
+   "far_depth_assumed_m": 1000000000.0,
+   "predicted_depth_m": 4.003193032368826,
+   "per_gap": [
+    3.7789728271963816,
+    4.021871832477259,
+    4.036248093407199,
+    4.003193032368826,
+    3.9257914227614163
+   ],
+   "measured_depth_m": 3.81
+  }
+ ],
+ "inverse_depth_ratio_measured": 2.187537180911769,
+ "inverse_depth_ratio_expected": 2.081967213114754,
+ "identification_note": "Image regions (x1, y1, x2, y2 in full-resolution pixels of frame 'time_s') used by analyze_flow.py to test that sideways-translation parallax is proportional to inverse depth. The identification of WHICH object is at which measured distance was made by looking at the video and is the one thing here that is not measured: edit 'depth_m' or the boxes if it is wrong. 'reference' marks the object whose measured depth sets the scale; 'far' marks the distant woods used as the zero-parallax reference (assumed depth range in 'far_depth_m')."
+}
